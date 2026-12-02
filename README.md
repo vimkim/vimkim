@@ -48,6 +48,7 @@ Rust · C++ · Go · Linux
 | [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch) | Daemon · CLI | CI | Tracks requested CUBRID `gha-ci` runs in a local SQLite ledger for downstream triage and alerts. |
 | [cubrid-ci](https://github.com/vimkim/cubrid-ci) | CLI | CI | Inspects PR status and collects exact-commit GitHub Actions evidence for test failure analysis. |
 | [cubrid-tc-chronicle](https://github.com/vimkim/cubrid-tc-chronicle) · [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry) | CLI · Web | CI Triage | Traces testcase failure history across commits and stores curated failure signatures and known-issue rules. |
+| [cubrid-tc-health](https://github.com/vimkim/cubrid-tc-health) *(private)* | Daemon · CLI · Skill | CI Triage | Surfaces per-commit confirmed failing, flaky, and repeated CUBRID testcases with tracking issues via web, REST API, CLI, and skill. |
 | [cubrid-jira](https://github.com/vimkim/cubrid-jira) · [cubrid-jira-duplicate](https://github.com/vimkim/cubrid-jira-duplicate) | CLI | JIRA | Searches/publishes Company JIRA issues and ranks duplicates before filing new bugs. |
 | [hermes-notify](https://github.com/vimkim/hermes-notify) | Daemon | Notify | Idempotent SQLite outbox that routes deduped CI/PR status cards with Actions URLs to Discord. |
 | [failure-tracker](https://github.com/vimkim/failure-tracker) | CLI | Self-Improve | SQLite failure ledger for deduplicating recurring workflow/skill/tool errors so parallel workers can claim and fix root causes. |
@@ -140,6 +141,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 - [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) <sub>updated 2026-12-01</sub> — Background PR orchestrator that chains code review, CI, failure analysis, and confirmed follow-up actions (private)
 - [cubrid-qahome](https://github.com/vimkim/cubrid-qahome) <sub>updated 2026-11-28</sub> — Python CLI for authenticated fetching and offline parsing of CUBRID QA portal pages (private)
+- [cubrid-tc-health](https://github.com/vimkim/cubrid-tc-health) <sub>updated 2026-12-02</sub> — Web dashboard, REST API, CLI, and agent skill tracking per-commit confirmed failing, flaky, and repeated CUBRID testcases (private)
 - [cubrid-dev2-custom-watchdog](https://github.com/vimkim/cubrid-dev2-custom-watchdog) <sub>updated 2026-07-02</sub> — Custom SSH and systemd watchdog guard for the dev2 server (private)
 - [cubrid-dev2-pid-io-observability](https://github.com/vimkim/cubrid-dev2-pid-io-observability) <sub>updated 2026-07-02</sub> — PID/process/cgroup-level I/O observability toolkit for dev2 incident attribution (private)
 - [my-cubrid-justfiles](https://github.com/vimkim/my-cubrid-justfiles) <sub>updated 2026-07-15</sub> — Personal per-ticket CUBRID justfiles (private)
