@@ -53,7 +53,7 @@ Rust · C++ · Go · Linux
 | [hermes-notify](https://github.com/vimkim/hermes-notify) | Daemon | Notify | Idempotent SQLite outbox that routes deduped CI/PR status cards with Actions URLs to Discord. |
 | [failure-tracker](https://github.com/vimkim/failure-tracker) | CLI | Self-Improve | SQLite failure ledger for deduplicating recurring workflow/skill/tool errors so parallel workers can claim and fix root causes. |
 
-![Herdr workspace showing project spaces and Codex agent sessions](https://github.com/user-attachments/assets/2773df34-adfd-42af-8665-2da5ff118340)
+<img width="2482" height="1547" alt="image" src="https://github.com/user-attachments/assets/7f0f06dc-3c3f-49fa-8365-9380e1991dc0" />
 
 *My daily workspace: project spaces on the left, the active agent session on the right.*
 
