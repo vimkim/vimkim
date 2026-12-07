@@ -75,7 +75,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [cubrid-dev2-server](https://github.com/vimkim/cubrid-dev2-server) <sub>updated 2026-10-29</sub> — Dev server environment setup for CUBRID development
 - [cubrid-gha-monitor](https://github.com/vimkim/cubrid-gha-monitor) <sub>updated 2026-12-02</sub> — Local dashboard for CUBRID GitHub Actions jobs, runner queues, and estimated start and finish times
 - [cubrid-ha-oneclick](https://github.com/vimkim/cubrid-ha-oneclick) <sub>updated 2025-12-10</sub> — One-click CUBRID HA setup
-- [cubrid-jira](https://github.com/vimkim/cubrid-jira) <sub>updated 2026-12-01</sub> — Provides `cubrid-jira-search` utility for AI agent skills and automation
+- [cubrid-jira](https://github.com/vimkim/cubrid-jira) <sub>updated 2026-12-05</sub> — Provides `cubrid-jira-search` utility for AI agent skills and automation
 - [cubrid-jira-duplicate](https://github.com/vimkim/cubrid-jira-duplicate) <sub>updated 2026-12-01</sub> — Ranks possible duplicate and related CUBRID Jira issues before you file a new one
 - [cubrid-language-tools](https://github.com/vimkim/cubrid-language-tools) <sub>updated 2026-11-25</sub> — Shared CUBRID SQL completion and syntax-checking engine with library, CLI, and LSP interfaces
 - [cubrid-logtopbind-rs](https://github.com/vimkim/cubrid-logtopbind-rs) <sub>updated 2025-02-08</sub> — CLI utility that rebinds CUBRID broker logs
@@ -94,7 +94,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [cubrid-xref](https://github.com/vimkim/cubrid-xref) <sub>updated 2026-11-28</sub> — Cached two-way lookup between CUBRID GitHub PRs (engine and testcase repos) and CBRD JIRA issues
 - [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-03</sub> — CUBRID-related utility scripts and settings
 - [my-cubrid-dev-containers](https://github.com/vimkim/my-cubrid-dev-containers) <sub>updated 2025-02-19</sub> — Dev Containers for CUBRID development
-- [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-04</sub> — Personal knowledge base of CUBRID design notes and architecture docs
+- [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-05</sub> — Personal knowledge base of CUBRID design notes and architecture docs
 - [my-cubrid-doxygen](https://github.com/vimkim/my-cubrid-doxygen) <sub>updated 2025-09-15</sub> — Personal Doxygen config for CUBRID source
 - [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira) <sub>updated 2026-12-04</sub> — CUBRID JIRA issues and drafts in Markdown
 - [volmap](https://github.com/vimkim/volmap) <sub>updated 2026-09-11</sub> — Read-only offline explorer for CUBRID volumes, pages, files, and records through a TUI, CLI, and web viewer
