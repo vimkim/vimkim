@@ -4,6 +4,8 @@ Neovim + LazyVim user and CLI/TUI maniac. I work on CUBRID and build tools for d
 
 Rust · C++ · Go · Linux
 
+[CV (vimkim.dev)](https://vimkim.dev) · [Blog (blog.vimkim.dev)](https://blog.vimkim.dev)
+
 ## Selected projects
 
 | Project | What it helps with |
@@ -179,4 +181,4 @@ CUBRID CI is moving away from CircleCI; the older Markdown uploader is also depr
 
 ## Contact
 
-[kimdhyungg@gmail.com](mailto:kimdhyungg@gmail.com)
+[kimdhyungg@gmail.com](mailto:kimdhyungg@gmail.com) · [vimkim.dev](https://vimkim.dev) · [blog.vimkim.dev](https://blog.vimkim.dev)
