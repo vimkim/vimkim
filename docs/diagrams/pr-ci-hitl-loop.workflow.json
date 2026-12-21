@@ -18,7 +18,7 @@
           "label": "Autonomous Daemon"
         },
         "backend": {
-          "label": "Herdr Space / CLI"
+          "label": "hc Terminal / CLI"
         }
       }
     }
@@ -39,7 +39,7 @@
     },
     {
       "id": "space",
-      "label": "Herdr Space & CLIs"
+      "label": "hc Terminals & CLIs"
     }
   ],
   "phases": [
@@ -155,7 +155,7 @@
       "lane": "space",
       "col": 3,
       "type": "backend",
-      "label": "S3 · Tab 1 Fix Loop",
+      "label": "S3 · Worker Fix Loop",
       "sublabel": "comments-fetch -> patch",
       "tag": "reply & push"
     },
@@ -223,7 +223,7 @@
       "id": "intake-to-build",
       "from": "intake",
       "to": "build_draft",
-      "label": "isolated Space",
+      "label": "isolated workenv",
       "role": "main"
     },
     {
@@ -342,7 +342,7 @@
       "title": "Comment-Fix Loop & Flake Handling",
       "items": [
         "Known flakes (known_ci_issue) trigger at most 1x automatic rerun per HEAD",
-        "PR comments or defects route to Tab 1 (S3), push a new HEAD, and restart Review + CI directly at D1"
+        "PR comments or defects route to a grouped worker (S3), push a new HEAD, and restart Review + CI directly at D1"
       ]
     },
     {

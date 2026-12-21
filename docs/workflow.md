@@ -16,16 +16,16 @@ Everything outside the core execution loop falls into four distinct layers:
 
 1. **External Systems:** **Company JIRA** (assigned `Confirmed` / `Develop` issues, triage, new bug filings, and transitions), **GitHub** (draft/open PRs, inline and top-level review comments, `gha-ci` Actions, and Merge Gates), and **Discord** (asynchronous operator notifications with direct Actions URLs).
 2. **Doc & Rule Repos:** Separate Git repositories hold durable Markdown artifacts before they touch external APIs—[my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) (PR bodies, CI failure reports, design notes), [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira) (structured Korean issue reports linted and pushed before JIRA publication), `my-cubrid-schedule` *(private)* (daily/weekly sheets), and [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) *(private)* (habit rules + `sync-lock.toml`).
-3. **Feature CLIs & Local State:** Focused single-purpose tools in Rust, Python, and Go ([work-tracker](https://github.com/vimkim/work-tracker), [failure-tracker](https://github.com/vimkim/failure-tracker), [cubrid-workenv](https://github.com/vimkim/cubrid-workenv), [cubrid-worktree](https://github.com/vimkim/cubrid-worktree), [cubrid-jira](https://github.com/vimkim/cubrid-jira), [cubrid-xref](https://github.com/vimkim/cubrid-xref), [cubrid-ci](https://github.com/vimkim/cubrid-ci), [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch)).
-4. **Background Daemons (`systemd --user`):** `daily-briefing` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))*, [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)*, [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), and [hermes-notify](https://github.com/vimkim/hermes-notify).
+3. **Feature CLIs & Local State:** Focused single-purpose tools in Rust, Python, and Go ([hc-commander](https://github.com/vimkim/hc-commander), [work-tracker](https://github.com/vimkim/work-tracker), [failure-tracker](https://github.com/vimkim/failure-tracker), [cubrid-workenv](https://github.com/vimkim/cubrid-workenv), [cubrid-worktree](https://github.com/vimkim/cubrid-worktree), [cubrid-jira](https://github.com/vimkim/cubrid-jira), [cubrid-xref](https://github.com/vimkim/cubrid-xref), [cubrid-ci](https://github.com/vimkim/cubrid-ci), [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch)).
+4. **Background Daemons (`systemd --user`):** [hc-commander](https://github.com/vimkim/hc-commander) (`hc-commander-daemon` & `hcc-web`), `daily-briefing` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))*, [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)*, [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), and [hermes-notify](https://github.com/vimkim/hermes-notify).
 
-### Continuous Intake Loop (`daily-briefing` → `Herdr Commander`)
+### Continuous Intake Loop (`daily-briefing` → `hc-commander`)
 
 Work does not start from a single prompt—it continuously flows in from external sources:
 
-1. `daily-briefing` polls **Company JIRA** (`Confirmed`/`Develop`), open **GitHub** PRs/review queues, [work-tracker](https://github.com/vimkim/work-tracker), [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), and live Herdr workspace state (`hcmd status`) in parallel.
-2. It cross-matches every `CBRD-NNNNN` ticket via [cubrid-xref](https://github.com/vimkim/cubrid-xref) against linked engine/testcase PRs, existing worktrees, and active Herdr Spaces (`in_herdr`) so already-running work is never double-dispatched.
-3. Ready tickets pass through `confirmed-issue-flow` to **Herdr Commander (`hcmd`)**, which spawns or routes a dedicated **Space Lead** (`tabs[0]`) for that ticket.
+1. `daily-briefing` polls **Company JIRA** (`Confirmed`/`Develop`), open **GitHub** PRs/review queues, [work-tracker](https://github.com/vimkim/work-tracker), [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), and live `herdr-core` terminal state (`hcc status`) in parallel.
+2. It cross-matches every `CBRD-NNNNN` ticket via [cubrid-xref](https://github.com/vimkim/cubrid-xref) against linked engine/testcase PRs, existing worktrees, and active grouped `hc` terminals (`in_herdr`) so already-running work is never double-dispatched.
+3. Ready tickets pass through `confirmed-issue-flow` to **hc-commander (`hcc`)**, which spawns or routes a grouped **lead terminal** (`hcc.group`, `hcc.role=lead`) for that ticket.
 
 ### `work-tracker`: `pwd`-Scoped Session Memory (Like `claude-mem`)
 
@@ -40,30 +40,30 @@ AI coding sessions frequently start fresh in a repository, hit context limits (`
 Running multiple database branches simultaneously on a single shared Linux host fails quickly if instances collide on runtime resources. [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) solves single-host multi-env isolation per worktree:
 
 - **Automatic allocation:** A host-wide registry assigns non-overlapping **master and broker TCP ports**, **broker SysV shared-memory (SHM/IPC) keys**, short TMP socket directories, dedicated install prefixes, and isolated database registries per worktree.
-- **Automatic reclamation:** When a Space finishes and `cubrid-worktree delete` runs (or `cub-workenv reset` executes during post-merge cleanup), live `cub_*` processes are checked first and all allocated ports and SHM keys are cleanly released back to the host pool.
+- **Automatic reclamation:** When a ticket finishes and `cubrid-worktree delete` runs (or `cub-workenv reset` executes during post-merge cleanup), live `cub_*` processes are checked first and all allocated ports and SHM keys are cleanly released back to the host pool.
 
 ---
 
-## 2. Herdr 4-Tier Agent Hierarchy
+## 2. Flat & Parented Agent Coordination (`hc-commander`)
 
-![Herdr 4-Tier Agent Hierarchy and Operating Guardrails](../assets/herdr-hierarchy-light.svg)
+![hc-commander Flat and Parented Agent Coordination](../assets/herdr-hierarchy-light.svg)
 
-Instead of running one giant agent session across multiple branches and noisy test logs, work is partitioned into a strict 4-tier hierarchy inside [Herdr](https://github.com/herdrdev/herdr) and coordinated via [herdr-commander](https://github.com/vimkim/herdr-commander) (`hcmd`):
+Instead of running one giant agent session or coupling orchestration to a rigid layout hierarchy, work runs in flat or parented [herdr-core](https://github.com/herdrdev/herdr) (`hc`) terminals coordinated via [hc-commander](https://github.com/vimkim/hc-commander) (`hcc`, `hcc-web`) and SQLite `state.db`:
 
-| Tier | Role | Location | Scope & Authority |
-| --- | --- | --- | --- |
-| **Tier 0** | **Herdr Commander** | Coordinating session (`hcmd`) | Consumes `daily-briefing` & [work-tracker](https://github.com/vimkim/work-tracker) `pwd` state; dispatches Space Leads asynchronously and harvests status/reports strictly via `hcmd digest` / `status` / `peek`. |
-| **Tier 1** | **Space Lead** | `tabs[0], panes[0]` per Space | Owns one ticket or review checkout with its own `cubrid-workenv` isolation; creates up to 8 scoped sub-tabs (`build`, `test`, `review`, `ci`). |
-| **Tier 2** | **Tab Lead** | `tabs[1..8], panes[0]` | Owns one concern inside a Space (`Tab 1` handles `fix_in_herdr` & PR comment fixes); splits up to 3 worker panes (`2x2` grid). Never creates new tabs. |
-| **Tier 3** | **Pane Worker** | `panes[1..3]` | Executes assigned commands (compiles, focused testkit runs, log tailing). Never creates tabs or splits panes. |
+| Component / Role | Label / Location | Scope & Authority |
+| --- | --- | --- |
+| **`hc-commander` daemon & `hcc-web`** | `systemd --user` (`state.db`) | Runs background supervision, drains token-authenticated `operator_commands`, enforces fail-closed `PolicyGuard` & `CloseGate`, and queues sticky human decisions. |
+| **Lead** (`hcc.role=lead`) | `hcc.group=<ticket>` | Owns one ticket or feature worktree with dedicated `cubrid-workenv` isolation; delegates builds, tests, and comment fixes via `hcc spawn --parent <self>` and hands off context via `hcc handoff write\|read`. |
+| **Review** (`hcc.role=review`) | `hcc.group=<review>` | Runs isolated PR review checkouts without mutating active implementation worktrees. |
+| **Worker** (`hcc.role=worker`) | `--parent <lead>` (AI or `--launcher shell`) | Executes scoped tasks (compiles, focused testkits, log triage, PR comment fixes) and closes through `hcc close`. |
 
 ### Key Operating Invariants
 
-- **Context-window hygiene:** Leads plan, delegate, and synthesize; noisy compiler output, testkit logs, and stack traces stay isolated in worker tabs/panes so orchestrator context stays lean.
-- **Quota & concurrency caps:** Up to **8 sub-tabs** per Space, **4 non-primary AI agents** per Space, and **10 working AI agents** session-wide (`--launcher shell` tabs for builds/tests are unrestricted within the 8-tab cap).
-- **Async-first Commander & event-driven worker waits, never `sleep`:** Herdr Commander dispatches Space Leads asynchronously and harvests status strictly via `hcmd digest` / `status` / `peek` (`hcmd wait` is strictly opt-in); Space and Tab Leads subscribe to Herdr socket events (`hcmd tab wait`, `hcmd pane wait`) rather than polling in shell `sleep` loops.
-- **Single writer per worktree:** Only one mutating agent writes to a Git worktree at a time; `hcmd find` / `hcmd status --verify-busy` checks active or `AGENT_BLOCKED` panes before sending prompts.
-- **Clean teardown:** Finished worker tabs and panes are closed automatically, leaving `tabs[0]` and `panes[0]` intact; environment ports and SHM keys are reclaimed on worktree deletion.
+- **Context-window hygiene:** Leads plan, delegate, and synthesize; noisy compiler output, testkit logs, and stack traces stay isolated in child worker terminals so lead context stays lean.
+- **Session cap & group deduplication:** Up to **50 live AI agents** session-wide (`max_session_agents = 50`); `hcc spawn --group <name>` defaults to `--on-existing fail` so one group never spawns duplicate terminals.
+- **Zero-token delta checks & event waits, never `sleep`:** Operators and coordinators harvest state via `hcc digest --since-last`, two-phase `hcc check`, `hcc status`, and `hcc read`, waiting via `hcc wait` / socket events rather than shell `sleep` polling loops.
+- **Fail-closed guardrails & single writer per worktree:** Every send passes `PolicyGuard`, every close passes `CloseGate`, the auto-decider trips a circuit breaker after 5 consecutive auto-sends, and only one mutating agent writes to a Git worktree at a time.
+- **Clean teardown:** Finished worker terminals close via `hcc close`; environment ports and SHM keys are reclaimed on `cubrid-worktree delete` / `cub-workenv reset`.
 
 ---
 
@@ -71,17 +71,17 @@ Instead of running one giant agent session across multiple branches and noisy te
 
 ![Closed-Loop Delivery with External Sources, Comment-Fix Loop, Issue Escalation, Discord, and HITL](../assets/pr-ci-hitl-loop-light.svg)
 
-Each ticket flows through a closed loop across Herdr Spaces, local feature CLIs, background daemons, and explicit HITL gates:
+Each ticket flows through a closed loop across grouped `hc` terminals, local feature CLIs, background daemons, and explicit HITL gates:
 
 ### Stage 1 — Intake & Isolated Environment (`S1`)
 
 1. `daily-briefing` and [cubrid-jira](https://github.com/vimkim/cubrid-jira) / [cubrid-xref](https://github.com/vimkim/cubrid-xref) pull assigned tickets and linked PRs from **Company JIRA** and **GitHub**.
-2. [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) + [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) allocate a ticket worktree, dedicated Herdr Space, and isolated TCP ports + SysV SHM keys on the shared host.
-3. [work-tracker](https://github.com/vimkim/work-tracker) provides the `pwd`-scoped resume brief so the Space Lead starts with full context.
+2. [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) + [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) allocate a ticket worktree, grouped `hc` lead terminal, and isolated TCP ports + SysV SHM keys on the shared host.
+3. [work-tracker](https://github.com/vimkim/work-tracker) provides the `pwd`-scoped resume brief so the lead terminal starts with full context.
 
 ### Stage 2 — Build & Two-Step Draft PR (`S2` → `H1`)
 
-1. Implementation runs in **Neovim + LazyVim** with Codex / Claude Code / Antigravity inside the Space, verified via `cubrid-build` and focused native testkits (`cubrid-test-sql-run`, `cubrid-test-medium-run`, `cubrid-test-shell-run`).
+1. Implementation runs in **Neovim + LazyVim** with Codex / Claude Code / Antigravity inside the ticket terminal, verified via `cubrid-build` and focused native testkits (`cubrid-test-sql-run`, `cubrid-test-medium-run`, `cubrid-test-shell-run`).
 2. `cubrid-pr-create` splits drafting from publishing:
    - **Local draft:** Pins `SOURCE_COMMIT`, writes structured PR materials in [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs), and runs lint/link checks.
    - **HITL Gate (`H1`):** Pushes and opens a `--draft` PR on **GitHub** **only after explicit human confirmation**.
@@ -91,7 +91,7 @@ Each ticket flows through a closed loop across Herdr Spaces, local feature CLIs,
 1. [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)* and [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch) track **GitHub** AI/human review state, PR comments, and `gha-ci` runs in parallel using an **AND-Join** gate.
 2. When CI fails, [cubrid-ci](https://github.com/vimkim/cubrid-ci), [cubrid-tc-chronicle](https://github.com/vimkim/cubrid-tc-chronicle), and [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry) classify failures:
    - **Confirmed known flake (`known_ci_issue`):** Automatically triggers at most **one** rerun per HEAD (`1x flake rerun`).
-   - **PR Review Comments & Defect Fix Loop (`S3`):** When reviewers post comments on GitHub or CI reports a PR defect, [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch) exports inline review comments, top-level review summaries, and conversation threads into context-rich Markdown. `fix_in_herdr` wakes the Space's `Tab 1` agent to evaluate every comment, apply verified fixes, re-run local tests, reply/resolve threads as appropriate, and push an updated HEAD—restarting Review + CI automatically.
+   - **PR Review Comments & Defect Fix Loop (`S3`):** When reviewers post comments on GitHub or CI reports a PR defect, [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch) exports inline review comments, top-level review summaries, and conversation threads into context-rich Markdown. `fix_in_herdr` dispatches a grouped worker terminal to evaluate every comment, apply verified fixes, re-run local tests, reply/resolve threads as appropriate, and push an updated HEAD—restarting Review + CI automatically.
    - **New Problem Discovery → HITL Issue Escalation (`H2`):** If investigation or CI triage uncovers an unrelated or pre-existing bug, the workflow **asks the human whether to file it as an issue**. On approval, [cubrid-jira-duplicate](https://github.com/vimkim/cubrid-jira-duplicate) checks for duplicates, the report is drafted and pushed in [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira), and [cubrid-jira](https://github.com/vimkim/cubrid-jira) (`--yes`) publishes the new issue to **Company JIRA** while linking any failing testcase in [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry).
 
 ### Stage 4 — Idempotent Async Notification (`D3`: `hermes-notify` → Discord → `H3`)
@@ -115,9 +115,9 @@ Merge handoff is strictly manual—models never self-invoke merges:
 
 | Area | Autonomous (Agents & Daemons) | Human-in-the-Loop (Explicit Gate) |
 | --- | --- | --- |
-| **Continuous Intake & Memory** | Poll JIRA/GitHub/ledger via `daily-briefing`; inject `work-tracker` `pwd` brief on `startup\|clear\|compact` | Selecting non-standard priorities or overriding `AGENT_BLOCKED` Spaces |
+| **Continuous Intake & Memory** | Poll JIRA/GitHub/ledger via `daily-briefing`; inject `work-tracker` `pwd` brief on `startup\|clear\|compact` | Selecting non-standard priorities or resolving sticky decisions or paused terminals in `hc-commander` |
 | **Host Environment Isolation** | Allocate & reclaim per-worktree ports, SysV SHM keys, sockets, and DBs via `cubrid-workenv` | Force-killing active `cub_*` daemons when `--force` is needed |
-| **PR Drafting & Comment Fixes** | Draft PR bodies in `my-cubrid-docs`, fetch comments via `gh-pr-comments-fetch`, patch & test in `Tab 1` | Confirming remote push & `--draft` PR creation (`H1`); resolving disputed review threads |
+| **PR Drafting & Comment Fixes** | Draft PR bodies in `my-cubrid-docs`, fetch comments via `gh-pr-comments-fetch`, patch & test in a grouped worker terminal | Confirming remote push & `--draft` PR creation (`H1`); resolving disputed review threads |
 | **CI Triage & Issue Escalation** | Classify failures, `1x` auto-rerun on known flakes, run duplicate checks with `cubrid-jira-duplicate` | Deciding whether to file a newly discovered bug to **Company JIRA** (`H2` + `--yes` publish) |
 | **Notifications & Ledger** | Route Discord cards via `hermes-notify`; log CI outcomes in `work-tracker` | Resolving `unknown` outbox delivery states before any re-send |
 | **Self-Improvement (`failure-tracker`)** | Deduplicate recurring failures (`record-failure`), claim disjoint repo patterns with TTL leases (`improve-failures`), apply structural fixes (`code_or_check` > `delete_or_fix_doc` > `add_doc`), verify, and `resolve` | Triaging escalated patterns (`failed_attempts >= 2`) or approving Tier 2 / major global policy changes |
@@ -154,6 +154,6 @@ Recurring workflow friction is captured and eliminated systematically rather tha
 | --- | --- |
 | **External Systems** | Company JIRA (`jira.cubrid.org`), GitHub (`CUBRID/*` PRs, comments, `gha-ci`), Discord |
 | **Doc & Rule Repos** | [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs), [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira), `my-cubrid-schedule` *(private)*, [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) *(private)* |
-| **Session, Failure & Host State CLIs** | [work-tracker](https://github.com/vimkim/work-tracker), [failure-tracker](https://github.com/vimkim/failure-tracker), [cubrid-workenv](https://github.com/vimkim/cubrid-workenv), [cubrid-worktree](https://github.com/vimkim/cubrid-worktree), [herdr-commander](https://github.com/vimkim/herdr-commander) |
+| **Session, Failure & Host State CLIs** | [hc-commander](https://github.com/vimkim/hc-commander), [work-tracker](https://github.com/vimkim/work-tracker), [failure-tracker](https://github.com/vimkim/failure-tracker), [cubrid-workenv](https://github.com/vimkim/cubrid-workenv), [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) |
 | **Domain CLIs & Skills** | [my-cubrid-skills](https://github.com/vimkim/my-cubrid-skills), [my-skills](https://github.com/vimkim/my-skills), [cubrid-jira](https://github.com/vimkim/cubrid-jira), [cubrid-jira-duplicate](https://github.com/vimkim/cubrid-jira-duplicate), [cubrid-xref](https://github.com/vimkim/cubrid-xref), [cubrid-ci](https://github.com/vimkim/cubrid-ci), [cubrid-tc-chronicle](https://github.com/vimkim/cubrid-tc-chronicle), [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry), [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch) |
-| **Background Daemons** | `daily-briefing` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))*, [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)*, [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), [hermes-notify](https://github.com/vimkim/hermes-notify), `pr-final-merge-handoff` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))* |
+| **Background Daemons** | [hc-commander](https://github.com/vimkim/hc-commander) (`hc-commander-daemon`, `hcc-web`), `daily-briefing` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))*, [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)*, [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch), [hermes-notify](https://github.com/vimkim/hermes-notify), `pr-final-merge-handoff` *(in [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow))* |

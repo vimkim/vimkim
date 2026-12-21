@@ -110,10 +110,10 @@
       ]
     },
     {
-      "id": "herdr_cmd",
+      "id": "hc_cmd",
       "type": "backend",
-      "label": "Herdr Commander",
-      "sublabel": "hcmd -> Space Lead (tabs[0])",
+      "label": "hc-commander (hcc)",
+      "sublabel": "grouped hc terminals · daemon",
       "pos": [
         722,
         400
@@ -189,7 +189,7 @@
         "work_tracker",
         "workenv",
         "domain_clis",
-        "herdr_cmd",
+        "hc_cmd",
         "failure_tracker"
       ]
     }
@@ -215,21 +215,21 @@
       "variant": "dashed"
     },
     {
-      "id": "briefing-to-hcmd",
+      "id": "briefing-to-hcc",
       "from": "daily_briefing",
-      "to": "herdr_cmd",
+      "to": "hc_cmd",
       "label": "confirmed-issue-flow",
       "variant": "emphasis"
     },
     {
-      "id": "hcmd-to-workenv",
-      "from": "herdr_cmd",
+      "id": "hcc-to-workenv",
+      "from": "hc_cmd",
       "to": "workenv",
       "label": "allocate ports/SHM"
     },
     {
-      "id": "hcmd-to-clis",
-      "from": "herdr_cmd",
+      "id": "hcc-to-clis",
+      "from": "hc_cmd",
       "to": "domain_clis",
       "label": "run skills"
     },
@@ -323,7 +323,7 @@
       "title": "Single-Host Isolation & Daemons",
       "items": [
         "cubrid-workenv assigns non-overlapping TCP ports, SysV SHM keys, sockets, and install prefixes and reclaims them on worktree delete",
-        "systemd --user daemons handle slow polling and outbox delivery while keeping Herdr Space context lean"
+        "systemd --user daemons (including hc-commander) handle slow polling, supervision, and outbox delivery while keeping lead context lean"
       ]
     }
   ]

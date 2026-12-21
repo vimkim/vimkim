@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg viewBox="0 0 1206 660" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 10.163s; width: 1206px; height: 660px; min-width: 0px;" width="1206" height="660" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
+<svg viewBox="0 0 1216 660" data-layout-contract="readable-v2" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-animation="trace" data-preset="classic" data-quality-profile="showcase" data-node-ui="" style="--flow-cycle: 10.163s; width: 1216px; height: 660px; min-width: 0px;" width="1216" height="660" xmlns="http://www.w3.org/2000/svg" data-theme="light"><style>
 /*
 JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
 These fixed bytes are shared by the viewer and its SVG/raster exports.
@@ -226,7 +226,7 @@ svg[data-focus-active] [data-focus-match] [data-detail-anchor], svg[data-reach-a
 .c-change-badge-added { fill: color-mix(in srgb, var(--backend-stroke) 18%, var(--mask)); stroke: var(--backend-stroke); }
 .c-change-badge-modified { fill: color-mix(in srgb, var(--cloud-stroke) 18%, var(--mask)); stroke: var(--cloud-stroke); }
 .c-change-badge-removed { fill: color-mix(in srgb, var(--security-stroke) 18%, var(--mask)); stroke: var(--security-stroke); }
-.c-change-swatch-removed { stroke-dasharray: 3, 2; }
+.c-change-swatch-removed { stroke-dasharray: 0.1, 2.6; stroke-linecap: round; stroke-width: 1.4; }
 .c-change-swatch-unchanged { fill: var(--mask); stroke: var(--text-dim); }
 .t-change-added, .t-change-badge-added { fill: var(--backend-stroke); }
 .t-change-modified, .t-change-badge-modified { fill: var(--cloud-stroke); }
@@ -234,21 +234,32 @@ svg[data-focus-active] [data-focus-match] [data-detail-anchor], svg[data-reach-a
 .m-change-added { fill: var(--backend-stroke); }
 .m-change-modified { fill: var(--cloud-stroke); }
 .m-change-removed { fill: var(--security-stroke); }
-svg [data-change="added"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--backend-stroke); stroke-width: 2.4; }
-svg [data-change="modified"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--cloud-stroke); stroke-width: 2.4; }
-svg [data-change="removed"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 5, 4; }
-svg rect[data-change="added"][data-graph-role], svg [data-change="added"] &gt; rect.c-lane-wash, svg [data-change="added"] &gt; rect.c-lane-rule { stroke: var(--backend-stroke); stroke-width: 2; stroke-dasharray: none; }
-svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"] &gt; rect.c-lane-wash, svg [data-change="modified"] &gt; rect.c-lane-rule { stroke: var(--cloud-stroke); stroke-width: 2; stroke-dasharray: none; }
-svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"] &gt; rect.c-lane-wash, svg [data-change="removed"] &gt; rect.c-lane-rule { stroke: var(--security-stroke); stroke-width: 1.4; stroke-dasharray: 5, 4; }
-svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from] &gt; path { stroke: var(--backend-stroke); stroke-width: 2.4; }
-svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from] &gt; path { stroke: var(--cloud-stroke); stroke-width: 2.4; }
-svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from] &gt; path { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 5, 4; }
+svg [data-change="added"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--backend-stroke); stroke-width: 1.75; }
+svg [data-change="modified"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--cloud-stroke); stroke-width: 1.75; }
+svg [data-change="removed"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg rect[data-change="added"][data-graph-role], svg [data-change="added"] &gt; rect.c-lane-wash, svg [data-change="added"] &gt; rect.c-lane-rule { stroke: var(--backend-stroke); stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"] &gt; rect.c-lane-wash, svg [data-change="modified"] &gt; rect.c-lane-rule { stroke: var(--cloud-stroke); stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"] &gt; rect.c-lane-wash, svg [data-change="removed"] &gt; rect.c-lane-rule { stroke: var(--security-stroke); stroke-width: 1.4; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from] &gt; path { stroke: var(--backend-stroke); stroke-width: 1.75; }
+svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from] &gt; path { stroke: var(--cloud-stroke); stroke-width: 1.75; }
+svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from] &gt; path { stroke: var(--security-stroke); stroke-width: 1.6; stroke-dasharray: 0.1, 3.4; stroke-linecap: round; }
+svg [data-change]:not([data-change="unchanged"])[data-edge-from] &gt; text:not([data-detail]):not([class*="t-change-badge"]), svg [data-change]:not([data-change="unchanged"])[data-edge-from] &gt; g &gt; text:not([class*="t-change-badge"]) { fill: var(--text); }
 svg [data-change="removed"], svg text[data-change="removed"] { opacity: 0.62; }
 svg [data-change="removed"] &gt; text[data-node-label], svg [data-change="removed"][data-graph-role] &gt; text, svg [data-change="removed"][data-edge-from] text, svg text[data-change="removed"], svg [data-er-row][data-change="removed"] &gt; text, svg [data-class-row][data-change="removed"] &gt; text { text-decoration: line-through; }
-svg [data-emphasis] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask), svg path[data-emphasis][data-edge-from], svg [data-emphasis][data-edge-from] &gt; path { stroke-width: 3.2; }
+svg [data-emphasis] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask), svg path[data-emphasis][data-edge-from], svg [data-emphasis][data-edge-from] &gt; path { stroke-width: 2.4; }
 svg [data-emphasis] &gt; text[data-node-label] { font-weight: 800; }
 svg [data-change-context="subdued"] { opacity: 0.48; }
 svg [data-change-context="subdued"] &gt; :is(rect, circle, ellipse, polygon, path)[class^="c-"]:not(.c-mask) { stroke-dasharray: none; }
+svg [data-node-id][data-change-context] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--text-dim) 6%, var(--mask)) !important; stroke: color-mix(in srgb, var(--text-dim) 72%, var(--mask)) !important; }
+svg [data-node-id][data-change="added"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--backend-stroke) 11%, var(--mask)) !important; stroke: var(--backend-stroke) !important; }
+svg [data-node-id][data-change="modified"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--cloud-stroke) 12%, var(--mask)) !important; stroke: var(--cloud-stroke) !important; }
+svg [data-node-id][data-change="removed"] &gt; :is(rect, circle, ellipse, polygon, path):not(.c-mask, .wf-solid, .wf-span, .wf-open, .tree-root, .tree-branch, .tree-leaf, .cl-type, .er-table):is(.c-frontend, .c-backend, .c-database, .c-cloud, .c-security, .c-messagebus, .c-external) { fill: color-mix(in srgb, var(--security-stroke) 7%, var(--mask)) !important; stroke: var(--security-stroke) !important; }
+svg path[data-change-context][data-edge-from]:is(.a-emphasis, .a-security, .a-dashed), svg [data-change-context][data-edge-from] &gt; path:is(.a-emphasis, .a-security, .a-dashed) { stroke: var(--arrow); }
+svg [data-change-context][data-edge-from] text:is(.t-edge-emphasis, .t-edge-security, .t-edge-dashed) { fill: var(--edge-label); }
+svg g[data-composition-frame-kind]:is([data-change], [data-change-context]) &gt; [data-graph-role="structural-frame-label-mask"] { fill: var(--mask) !important; stroke: var(--lane-stroke) !important; }
+svg g[data-composition-frame-kind]:is([data-change], [data-change-context]) &gt; text[data-boundary-label] { fill: var(--text-muted); }
+svg rect[data-graph-role="structural-frame"][data-change-context]:is(.c-security-group, .c-region) { stroke: var(--lane-stroke); }
+.c-activation-review { fill: color-mix(in srgb, var(--text-dim) 14%, var(--mask)); stroke: color-mix(in srgb, var(--text-dim) 80%, var(--mask)); }
 svg [data-node-id] { cursor: pointer; transition: opacity 0.18s, fill-opacity 0.18s, stroke-opacity 0.18s, filter 0.18s; }
 svg [data-edge-from], svg [data-graph-role="automatic-crossover-underlay"] { transition: opacity 0.18s, filter 0.18s; }
 svg [data-node-id]:hover, svg [data-node-id]:focus-visible { filter: drop-shadow(0 0 7px var(--frontend-stroke)); outline: none; }
@@ -459,13 +470,13 @@ svg[data-preset="editorial"] { --flow-halo-peak: 0.07; --flow-glow-peak: 0.28; -
 @keyframes archify-relay-comet-2 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
   1.181% { opacity: var(--flow-peak, 0.9); }
-  8.314% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
-  9.888%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
+  8.173% { stroke-dashoffset: var(--flow-shift, 0px); opacity: var(--flow-peak, 0.9); }
+  9.747%, 100% { stroke-dashoffset: var(--flow-shift, 0px); opacity: 0; }
 }
 @keyframes archify-relay-wake-2 { 
-  0%, 2.494% { opacity: 0; }
-  8.314% { opacity: var(--flow-peak, 0.3); }
-  17.169%, 100% { stroke-dashoffset: 0px; opacity: 0; }
+  0%, 2.452% { opacity: 0; }
+  8.173% { opacity: var(--flow-peak, 0.3); }
+  17.029%, 100% { stroke-dashoffset: 0px; opacity: 0; }
 }
 @keyframes archify-relay-comet-3 { 
   0% { stroke-dashoffset: calc(var(--flow-len, 0px) + var(--flow-shift, 0px)); opacity: 0; animation-timing-function: cubic-bezier(0.45, 0.05, 0.35, 1); }
@@ -720,7 +731,7 @@ svg[data-node-ui] g[data-edge-from] &gt; rect.c-mask { rx: 7px; stroke: var(--la
 svg[data-node-ui][data-preset="blueprint"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 2px; }
 svg[data-node-ui][data-preset="editorial"] :is([data-graph-role="structural-frame-label-mask"], g[data-edge-from] &gt; rect.c-mask, .phase-chip) { rx: 3px; }
 :root, svg { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248, 250, 252, 0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --frontend-fill: rgba(34, 211, 238, 0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52, 211, 153, 0.18); --backend-stroke: #059669; --database-fill: rgba(167, 139, 250, 0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251, 191, 36, 0.18); --cloud-stroke: #d97706; --security-fill: rgba(251, 113, 133, 0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251, 146, 60, 0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148, 163, 184, 0.18); --external-stroke: #64748b; --toolbar-bg: rgba(255, 255, 255, 0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; --flow-cycle: ; --flow-halo-peak: ; --flow-glow-peak: ; --flow-tail-peak: ; --flow-head-peak: ; --flow-wake-peak: ; --flow-ripple-peak: ; --flow-peak: ; }
-</style><rect x="0" y="0" width="1206" height="660" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
+</style><rect x="0" y="0" width="1216" height="660" fill="#f4f5f7"/><metadata id="archify-software-notices">NOTICE
 Archify
 Copyright (c) 2026 tt-a1i (Archify)
 Copyright (c) 2025 Cocoon AI
@@ -1132,101 +1143,101 @@ opened. The complete license is preserved in
         <rect width="100%" height="100%" fill="url(#grid)"/>
 
         <!-- Swimlanes -->
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="1150" height="106" rx="10" class="c-lane" stroke-width="1"/>
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-0-exception" x="46" y="58" width="1138" height="94" rx="8" class="c-security-group" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="1160" height="106" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="exception-lane" data-composition-frame-id="lane-0-exception" x="46" y="58" width="1148" height="94" rx="8" class="c-security-group" stroke-width="1"/>
         <text x="54" y="74" class="t-security" font-size="10" font-weight="600">EX / HITL Decision Gates</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="178" width="1150" height="106" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="178" width="1160" height="106" rx="10" class="c-lane" stroke-width="1"/>
         <text x="54" y="200" class="t-muted" font-size="10" font-weight="600">02 / External Systems</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="304" width="1150" height="106" rx="10" class="c-lane" stroke-width="1"/>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-2" x="40" y="304" width="1160" height="106" rx="10" class="c-lane" stroke-width="1"/>
         <text x="54" y="326" class="t-muted" font-size="10" font-weight="600">03 / Autonomous Daemons</text>
 
-        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="40" y="430" width="1150" height="106" rx="10" class="c-lane" stroke-width="1"/>
-        <text x="54" y="452" class="t-muted" font-size="10" font-weight="600">04 / Herdr Space &amp; CLIs</text>
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-3" x="40" y="430" width="1160" height="106" rx="10" class="c-lane" stroke-width="1"/>
+        <text x="54" y="452" class="t-muted" font-size="10" font-weight="600">04 / hc Terminals &amp; CLIs</text>
 
         <!-- Phase headers -->
-        <path d="M 80 35 H 379.2" class="a-default phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
-        <rect x="178.8" y="27" width="101.6" height="16" rx="8" class="c-mask phase-chip"/>
-        <text x="229.6" y="38.5" class="t-muted" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">1. Intake &amp; Draft</text>
-        <path d="M 423.20000000000005 35 H 708.8" class="a-emphasis phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
-        <rect x="503.2" y="27" width="125.6" height="16" rx="8" class="c-mask phase-chip"/>
-        <text x="566" y="38.5" class="t-backend" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">2. Review, CI &amp; Triage</text>
-        <path d="M 864.4000000000001 35 H 1147.6" class="a-dashed phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
-        <rect x="933.6" y="27" width="144.8" height="16" rx="8" class="c-mask phase-chip"/>
-        <text x="1006" y="38.5" class="t-messagebus" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">3. Notify, Merge &amp; Cleanup</text>
+        <path d="M 80 35 H 388.8" class="a-default phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
+        <rect x="183.60000000000002" y="27" width="101.6" height="16" rx="8" class="c-mask phase-chip"/>
+        <text x="234.4" y="38.5" class="t-muted" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">1. Intake &amp; Draft</text>
+        <path d="M 432.80000000000007 35 H 718.4000000000001" class="a-emphasis phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
+        <rect x="512.8000000000001" y="27" width="125.6" height="16" rx="8" class="c-mask phase-chip"/>
+        <text x="575.6" y="38.5" class="t-backend" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">2. Review, CI &amp; Triage</text>
+        <path d="M 874 35 H 1157.2" class="a-dashed phase-rule" stroke-width="1" stroke-linecap="round" fill="none"/>
+        <rect x="943.2" y="27" width="144.8" height="16" rx="8" class="c-mask phase-chip"/>
+        <text x="1015.6" y="38.5" class="t-messagebus" font-size="8" font-weight="600" text-anchor="middle" letter-spacing=".04em">3. Notify, Merge &amp; Cleanup</text>
 
         <!-- Workflow groups -->
 
 
         <!-- Edge paths -->
-        <path data-edge-from="build_draft" data-edge-to="h1_draft" data-edge-label="local draft ready" data-edge-key="0" data-edge-id="build-to-h1" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="341.2,464;341.2,154" d="M 341.2 464 L 341.2 154" class="a-security" data-animate="edge" style="--step: 2;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="discord" data-edge-to="h3_triage" data-edge-label="human reads" data-edge-key="1" data-edge-id="discord-to-h3" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="902.4,220;902.4,146" d="M 902.4 220 L 902.4 146" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="fix_loop" data-edge-to="pr_flow" data-edge-label="new HEAD -&gt; re-run" data-edge-key="2" data-edge-id="fix-to-prflow" data-composition-routing="workflow-v2-auto" data-edge-role="return" data-composition-points="608.8,498;461.2,498;461.2,406" d="M 608.8 498 L 469.2 498 Q 461.2 498 461.2 490 L 461.2 406" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
-        <path data-edge-from="github" data-edge-to="pr_flow" data-edge-label="PR &amp; CI events" data-edge-key="3" data-edge-id="github-to-prflow" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="461.2,272;461.2,338" d="M 461.2 272 L 461.2 338" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="h1_draft" data-edge-to="github" data-edge-label="push --draft PR" data-edge-key="4" data-edge-id="h1-to-github" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="365.2,154;365.2,180;461.2,180;461.2,220" d="M 365.2 154 L 365.2 172 Q 365.2 180 373.2 180 L 453.2 180 Q 461.2 180 461.2 188 L 461.2 220" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="h2_issue" data-edge-to="jira" data-edge-label="publish issue" data-edge-key="5" data-edge-id="h2-to-jira" data-composition-routing="workflow-v2-auto" data-edge-role="return" data-composition-points="670.8,86;670.8,70;262.2,70;262.2,288;118,288;118,272" d="M 670.8 86 L 670.8 78 Q 670.8 70 662.8 70 L 270.2 70 Q 262.2 70 262.2 78 L 262.2 280 Q 262.2 288 254.2 288 L 126 288 Q 118 288 118 280 L 118 272" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="h3_triage" data-edge-to="h4_merge" data-edge-label="ready to merge" data-edge-key="6" data-edge-id="h3-to-h4" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="964.4,120;1049.6,120" d="M 964.4 120 L 1049.6 120" class="a-security" data-animate="edge" style="--step: 9;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="h4_merge" data-edge-to="merge_handoff" data-edge-label="confirmed --yes" data-edge-key="7" data-edge-id="h4-to-handoff" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="1109.6,154;1109.6,346" d="M 1109.6 154 L 1109.6 346" class="a-emphasis" data-animate="edge" style="--step: 10;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
-        <path data-edge-from="merge_handoff" data-edge-to="cleanup" data-edge-label="merged -&gt; reclaim" data-edge-key="8" data-edge-id="handoff-to-cleanup" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="1109.6,398;1109.6,464" d="M 1109.6 398 L 1109.6 464" class="a-default" data-animate="edge" style="--step: 11;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="hermes" data-edge-to="discord" data-edge-label="deduped card" data-edge-key="9" data-edge-id="hermes-to-discord" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="902.4,338;902.4,272" d="M 902.4 338 L 902.4 272" class="a-dashed" data-animate="edge" style="--step: 7;" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
-        <path data-edge-from="intake" data-edge-to="build_draft" data-edge-label="isolated Space" data-edge-key="10" data-edge-id="intake-to-build" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="188,498;273.2,498" d="M 188 498 L 273.2 498" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="build_draft" data-edge-to="h1_draft" data-edge-label="local draft ready" data-edge-key="0" data-edge-id="build-to-h1" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="350.8,464;350.8,154" d="M 350.8 464 L 350.8 154" class="a-security" data-animate="edge" style="--step: 2;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="discord" data-edge-to="h3_triage" data-edge-label="human reads" data-edge-key="1" data-edge-id="discord-to-h3" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="912,220;912,146" d="M 912 220 L 912 146" class="a-security" data-animate="edge" style="--step: 8;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="fix_loop" data-edge-to="pr_flow" data-edge-label="new HEAD -&gt; re-run" data-edge-key="2" data-edge-id="fix-to-prflow" data-composition-routing="workflow-v2-auto" data-edge-role="return" data-composition-points="614.4,498;470.8,498;470.8,406" d="M 614.4 498 L 478.8 498 Q 470.8 498 470.8 490 L 470.8 406" class="a-dashed" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
+        <path data-edge-from="github" data-edge-to="pr_flow" data-edge-label="PR &amp; CI events" data-edge-key="3" data-edge-id="github-to-prflow" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="470.8,272;470.8,338" d="M 470.8 272 L 470.8 338" class="a-emphasis" data-animate="edge" style="--step: 4;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="h1_draft" data-edge-to="github" data-edge-label="push --draft PR" data-edge-key="4" data-edge-id="h1-to-github" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="374.8,154;374.8,180;470.8,180;470.8,220" d="M 374.8 154 L 374.8 172 Q 374.8 180 382.8 180 L 462.8 180 Q 470.8 180 470.8 188 L 470.8 220" class="a-emphasis" data-animate="edge" style="--step: 3;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="h2_issue" data-edge-to="jira" data-edge-label="publish issue" data-edge-key="5" data-edge-id="h2-to-jira" data-composition-routing="workflow-v2-auto" data-edge-role="return" data-composition-points="680.4,86;680.4,70;207.8,70;207.8,288;118,288;118,272" d="M 680.4 86 L 680.4 78 Q 680.4 70 672.4 70 L 215.8 70 Q 207.8 70 207.8 78 L 207.8 280 Q 207.8 288 199.8 288 L 126 288 Q 118 288 118 280 L 118 272" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="h3_triage" data-edge-to="h4_merge" data-edge-label="ready to merge" data-edge-key="6" data-edge-id="h3-to-h4" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="974,120;1059.2,120" d="M 974 120 L 1059.2 120" class="a-security" data-animate="edge" style="--step: 9;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="h4_merge" data-edge-to="merge_handoff" data-edge-label="confirmed --yes" data-edge-key="7" data-edge-id="h4-to-handoff" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="1119.2,154;1119.2,346" d="M 1119.2 154 L 1119.2 346" class="a-emphasis" data-animate="edge" style="--step: 10;" stroke-width="1.8" marker-end="url(#arrowhead-emphasis)"/>
+        <path data-edge-from="merge_handoff" data-edge-to="cleanup" data-edge-label="merged -&gt; reclaim" data-edge-key="8" data-edge-id="handoff-to-cleanup" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="1119.2,398;1119.2,464" d="M 1119.2 398 L 1119.2 464" class="a-default" data-animate="edge" style="--step: 11;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="hermes" data-edge-to="discord" data-edge-label="deduped card" data-edge-key="9" data-edge-id="hermes-to-discord" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="912,338;912,272" d="M 912 338 L 912 272" class="a-dashed" data-animate="edge" style="--step: 7;" stroke-width="1.4" marker-end="url(#arrowhead-dashed)"/>
+        <path data-edge-from="intake" data-edge-to="build_draft" data-edge-label="isolated workenv" data-edge-key="10" data-edge-id="intake-to-build" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="188,498;282.8,498" d="M 188 498 L 282.8 498" class="a-default" data-animate="edge" style="--step: 1;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
         <path data-edge-from="jira" data-edge-to="intake" data-edge-label="pull CBRD" data-edge-key="11" data-edge-id="jira-to-intake" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="68,246;52,246;52,357;32,357;32,498;48,498" d="M 68 246 L 58 246 Q 52 246 52 252 L 52 351 Q 52 357 46 357 L 38 357 Q 32 357 32 363 L 32 492 Q 32 498 38 498 L 48 498" class="a-default" data-animate="edge" style="--step: 0;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="pr_flow" data-edge-to="ci_triage" data-edge-label="classify run" data-edge-key="12" data-edge-id="prflow-to-triage" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="523.2,372;598.8,372" d="M 523.2 372 L 598.8 372" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
-        <path data-edge-from="ci_triage" data-edge-to="fix_loop" data-edge-label="comments / defect" data-edge-key="13" data-edge-id="triage-to-fix" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="670.8,406;670.8,464" d="M 670.8 406 L 670.8 464" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="ci_triage" data-edge-to="h2_issue" data-edge-label="new bug?" data-edge-key="14" data-edge-id="triage-to-h2" data-composition-routing="workflow-v2-auto" data-edge-role="branch" data-composition-points="670.8,338;670.8,154" d="M 670.8 338 L 670.8 154" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
-        <path data-edge-from="ci_triage" data-edge-to="hermes" data-edge-label="status &amp; outcomes" data-edge-key="15" data-edge-id="triage-to-hermes" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="742.8,372;842.4,372" d="M 742.8 372 L 842.4 372" class="a-default" data-animate="edge" style="--step: 6;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="pr_flow" data-edge-to="ci_triage" data-edge-label="classify run" data-edge-key="12" data-edge-id="prflow-to-triage" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="532.8,372;608.4,372" d="M 532.8 372 L 608.4 372" class="a-default" data-animate="edge" style="--step: 5;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
+        <path data-edge-from="ci_triage" data-edge-to="fix_loop" data-edge-label="comments / defect" data-edge-key="13" data-edge-id="triage-to-fix" data-composition-routing="workflow-v2-auto" data-edge-role="error" data-composition-points="680.4,406;680.4,464" d="M 680.4 406 L 680.4 464" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="ci_triage" data-edge-to="h2_issue" data-edge-label="new bug?" data-edge-key="14" data-edge-id="triage-to-h2" data-composition-routing="workflow-v2-auto" data-edge-role="branch" data-composition-points="680.4,338;680.4,154" d="M 680.4 338 L 680.4 154" class="a-security" data-animate="edge" style="--step: 12;" stroke-width="1.4" marker-end="url(#arrowhead-security)"/>
+        <path data-edge-from="ci_triage" data-edge-to="hermes" data-edge-label="status &amp; outcomes" data-edge-key="15" data-edge-id="triage-to-hermes" data-composition-routing="workflow-v2-auto" data-edge-role="main" data-composition-points="752.4,372;852,372" d="M 752.4 372 L 852 372" class="a-default" data-animate="edge" style="--step: 6;" stroke-width="1.4" marker-end="url(#arrowhead)"/>
 
         <!-- Nodes -->
         <g id="node-h1_draft" data-node-id="h1_draft" data-node-label="H1 · Confirm Draft PR" tabindex="0" role="button" aria-label="Focus H1 · Confirm Draft PR, review lint &amp; push, HITL Decision Gates › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="security" data-node-sublabel="review lint &amp; push" data-node-tag="HITL gate" data-node-context="HITL Decision Gates › 1. Intake &amp; Draft">
           <title>H1 · Confirm Draft PR · review lint &amp; push · HITL Decision Gates › 1. Intake &amp; Draft · HITL gate</title>
-          <rect x="271.2" y="86" width="140" height="68" rx="8" class="c-mask"/>
-          <rect x="271.2" y="86" width="140" height="68" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(277.2 92) scale(0.6875)">
+          <rect x="280.8" y="86" width="140" height="68" rx="8" class="c-mask"/>
+          <rect x="280.8" y="86" width="140" height="68" rx="8" class="c-security" data-animate="node" style="--step: 3; --flow-node-name: archify-relay-node-3;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(286.8 92) scale(0.6875)">
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="341.2" y="117.5" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">H1 · Confirm Draft PR</text>
-          <text x="341.2" y="132.3" class="t-muted" font-size="8" text-anchor="middle">review lint &amp; push</text>
-        <text x="341.2" y="145.1" class="t-security" font-size="7" text-anchor="middle">HITL gate</text>
+          <text data-node-label="" x="350.8" y="117.5" class="t-primary" font-size="10.4" font-weight="600" text-anchor="middle">H1 · Confirm Draft PR</text>
+          <text x="350.8" y="132.3" class="t-muted" font-size="8" text-anchor="middle">review lint &amp; push</text>
+        <text x="350.8" y="145.1" class="t-security" font-size="7" text-anchor="middle">HITL gate</text>
         </g>
 
         <g id="node-h2_issue" data-node-id="h2_issue" data-node-label="H2 · File New Bug?" tabindex="0" role="button" aria-label="Focus H2 · File New Bug?, jira-dup -&gt; my-cubrid-jira, HITL Decision Gates › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="security" data-node-sublabel="jira-dup -&gt; my-cubrid-jira" data-node-tag="HITL --yes" data-node-context="HITL Decision Gates › 2. Review, CI &amp; Triage">
           <title>H2 · File New Bug? · jira-dup -&gt; my-cubrid-jira · HITL Decision Gates › 2. Review, CI &amp; Triage · HITL --yes</title>
-          <rect x="604.8" y="86" width="132" height="68" rx="8" class="c-mask"/>
-          <rect x="604.8" y="86" width="132" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(610.8 92) scale(0.6875)">
+          <rect x="614.4" y="86" width="132" height="68" rx="8" class="c-mask"/>
+          <rect x="614.4" y="86" width="132" height="68" rx="8" class="c-security" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-8;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(620.4 92) scale(0.6875)">
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="670.8" y="118.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">H2 · File New Bug?</text>
-          <text x="670.8" y="133" class="t-muted" font-size="7.9" text-anchor="middle">jira-dup -&gt; my-cubrid-jira</text>
-        <text x="670.8" y="145.8" class="t-security" font-size="7" text-anchor="middle">HITL --yes</text>
+          <text data-node-label="" x="680.4" y="118.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">H2 · File New Bug?</text>
+          <text x="680.4" y="133" class="t-muted" font-size="7.9" text-anchor="middle">jira-dup -&gt; my-cubrid-jira</text>
+        <text x="680.4" y="145.8" class="t-security" font-size="7" text-anchor="middle">HITL --yes</text>
         </g>
 
         <g id="node-h3_triage" data-node-id="h3_triage" data-node-label="H3 · Discord Triage" tabindex="0" role="button" aria-label="Focus H3 · Discord Triage, inspect alert &amp; steer, HITL Decision Gates › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="security" data-node-sublabel="inspect alert &amp; steer" data-node-context="HITL Decision Gates › 3. Notify, Merge &amp; Cleanup">
           <title>H3 · Discord Triage · inspect alert &amp; steer · HITL Decision Gates › 3. Notify, Merge &amp; Cleanup</title>
-          <rect x="840.4" y="94" width="124" height="52" rx="8" class="c-mask"/>
-          <rect x="840.4" y="94" width="124" height="52" rx="8" class="c-security" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-11;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(846.4 100) scale(0.6875)">
+          <rect x="850" y="94" width="124" height="52" rx="8" class="c-mask"/>
+          <rect x="850" y="94" width="124" height="52" rx="8" class="c-security" data-animate="node" style="--step: 9; --flow-node-name: archify-relay-node-11;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(856 100) scale(0.6875)">
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="902.4" y="125.2" class="t-primary" font-size="10.1" font-weight="600" text-anchor="middle">H3 · Discord Triage</text>
-          <text x="902.4" y="139.9" class="t-muted" font-size="8" text-anchor="middle">inspect alert &amp; steer</text>
+          <text data-node-label="" x="912" y="125.2" class="t-primary" font-size="10.1" font-weight="600" text-anchor="middle">H3 · Discord Triage</text>
+          <text x="912" y="139.9" class="t-muted" font-size="8" text-anchor="middle">inspect alert &amp; steer</text>
         </g>
 
         <g id="node-h4_merge" data-node-id="h4_merge" data-node-label="H4 · Approve Merge" tabindex="0" role="button" aria-label="Focus H4 · Approve Merge, plan + msg lint, HITL Decision Gates › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="security" data-node-sublabel="plan + msg lint" data-node-tag="HITL --yes" data-node-context="HITL Decision Gates › 3. Notify, Merge &amp; Cleanup">
           <title>H4 · Approve Merge · plan + msg lint · HITL Decision Gates › 3. Notify, Merge &amp; Cleanup · HITL --yes</title>
-          <rect x="1049.6" y="86" width="120" height="68" rx="8" class="c-mask"/>
-          <rect x="1049.6" y="86" width="120" height="68" rx="8" class="c-security" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-12;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(1055.6 92) scale(0.6875)">
+          <rect x="1059.2" y="86" width="120" height="68" rx="8" class="c-mask"/>
+          <rect x="1059.2" y="86" width="120" height="68" rx="8" class="c-security" data-animate="node" style="--step: 10; --flow-node-name: archify-relay-node-12;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="security" class="semantic-sigil s-security" transform="translate(1065.2 92) scale(0.6875)">
             <path d="M8 2.2 13 4v3.5c0 3.1-1.8 5.4-5 6.5-3.2-1.1-5-3.4-5-6.5V4Z"/>
             <path d="m5.8 8 1.5 1.5 3-3"/>
           </g>
-          <text data-node-label="" x="1109.6" y="117.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">H4 · Approve Merge</text>
-          <text x="1109.6" y="132.1" class="t-muted" font-size="8" text-anchor="middle">plan + msg lint</text>
-        <text x="1109.6" y="144.9" class="t-security" font-size="7" text-anchor="middle">HITL --yes</text>
+          <text data-node-label="" x="1119.2" y="117.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">H4 · Approve Merge</text>
+          <text x="1119.2" y="132.1" class="t-muted" font-size="8" text-anchor="middle">plan + msg lint</text>
+        <text x="1119.2" y="144.9" class="t-security" font-size="7" text-anchor="middle">HITL --yes</text>
         </g>
 
         <g id="node-jira" data-node-id="jira" data-node-label="Company JIRA" tabindex="0" role="button" aria-label="Focus Company JIRA, Confirmed / Develop, External Systems › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="external" data-node-sublabel="Confirmed / Develop" data-node-context="External Systems › 1. Intake &amp; Draft">
@@ -1243,89 +1254,89 @@ opened. The complete license is preserved in
 
         <g id="node-github" data-node-id="github" data-node-label="GitHub (CUBRID)" tabindex="0" role="button" aria-label="Focus GitHub (CUBRID), PR · comments · gha-ci, External Systems › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="external" data-node-sublabel="PR · comments · gha-ci" data-node-context="External Systems › 2. Review, CI &amp; Triage">
           <title>GitHub (CUBRID) · PR · comments · gha-ci · External Systems › 2. Review, CI &amp; Triage</title>
-          <rect x="405.2" y="220" width="112" height="52" rx="8" class="c-mask"/>
-          <rect x="405.2" y="220" width="112" height="52" rx="8" class="c-external" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(411.2 226) scale(0.6875)">
+          <rect x="412.8" y="220" width="116" height="52" rx="8" class="c-mask"/>
+          <rect x="412.8" y="220" width="116" height="52" rx="8" class="c-external" data-animate="node" style="--step: 4; --flow-node-name: archify-relay-node-4;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(418.8 226) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="461.2" y="252.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">GitHub (CUBRID)</text>
-          <text x="461.2" y="266.9" class="t-muted" font-size="7.8" text-anchor="middle">PR · comments · gha-ci</text>
+          <text data-node-label="" x="470.8" y="252.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">GitHub (CUBRID)</text>
+          <text x="470.8" y="267.1" class="t-muted" font-size="8" text-anchor="middle">PR · comments · gha-ci</text>
         </g>
 
         <g id="node-discord" data-node-id="discord" data-node-label="Discord Alerts" tabindex="0" role="button" aria-label="Focus Discord Alerts, cards + Actions URL, External Systems › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="external" data-node-sublabel="cards + Actions URL" data-node-context="External Systems › 3. Notify, Merge &amp; Cleanup">
           <title>Discord Alerts · cards + Actions URL · External Systems › 3. Notify, Merge &amp; Cleanup</title>
-          <rect x="852.4" y="220" width="100" height="52" rx="8" class="c-mask"/>
-          <rect x="852.4" y="220" width="100" height="52" rx="8" class="c-external" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-10;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(858.4 226) scale(0.6875)">
+          <rect x="862" y="220" width="100" height="52" rx="8" class="c-mask"/>
+          <rect x="862" y="220" width="100" height="52" rx="8" class="c-external" data-animate="node" style="--step: 8; --flow-node-name: archify-relay-node-10;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(868 226) scale(0.6875)">
             <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
             <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
           </g>
-          <text data-node-label="" x="902.4" y="252.1" class="t-primary" font-size="10.9" font-weight="600" text-anchor="middle">Discord Alerts</text>
-          <text x="902.4" y="267" class="t-muted" font-size="8" text-anchor="middle">cards + Actions URL</text>
+          <text data-node-label="" x="912" y="252.1" class="t-primary" font-size="10.9" font-weight="600" text-anchor="middle">Discord Alerts</text>
+          <text x="912" y="267" class="t-muted" font-size="8" text-anchor="middle">cards + Actions URL</text>
         </g>
 
         <g id="node-pr_flow" data-node-id="pr_flow" data-node-label="D1 · cubrid-pr-flow" tabindex="0" role="button" aria-label="Focus D1 · cubrid-pr-flow, parallel review + CI, Autonomous Daemons › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="parallel review + CI" data-node-tag="AND-Join" data-node-context="Autonomous Daemons › 2. Review, CI &amp; Triage">
           <title>D1 · cubrid-pr-flow · parallel review + CI · Autonomous Daemons › 2. Review, CI &amp; Triage · AND-Join</title>
-          <rect x="399.2" y="338" width="124" height="68" rx="8" class="c-mask"/>
-          <rect x="399.2" y="338" width="124" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(405.2 344) scale(0.6875)">
+          <rect x="408.8" y="338" width="124" height="68" rx="8" class="c-mask"/>
+          <rect x="408.8" y="338" width="124" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 5; --flow-node-name: archify-relay-node-5;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(414.8 344) scale(0.6875)">
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="461.2" y="369.2" class="t-primary" font-size="10.1" font-weight="600" text-anchor="middle">D1 · cubrid-pr-flow</text>
-          <text x="461.2" y="383.9" class="t-muted" font-size="8" text-anchor="middle">parallel review + CI</text>
-        <text x="461.2" y="396.7" class="t-messagebus" font-size="7" text-anchor="middle">AND-Join</text>
+          <text data-node-label="" x="470.8" y="369.2" class="t-primary" font-size="10.1" font-weight="600" text-anchor="middle">D1 · cubrid-pr-flow</text>
+          <text x="470.8" y="383.9" class="t-muted" font-size="8" text-anchor="middle">parallel review + CI</text>
+        <text x="470.8" y="396.7" class="t-messagebus" font-size="7" text-anchor="middle">AND-Join</text>
         </g>
 
         <g id="node-ci_triage" data-node-id="ci_triage" data-node-label="D2 · ci-watch &amp; Triage" tabindex="0" role="button" aria-label="Focus D2 · ci-watch &amp; Triage, cubrid-ci · tcc · tcr, Autonomous Daemons › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="cubrid-ci · tcc · tcr" data-node-tag="1x flake rerun" data-node-context="Autonomous Daemons › 2. Review, CI &amp; Triage">
           <title>D2 · ci-watch &amp; Triage · cubrid-ci · tcc · tcr · Autonomous Daemons › 2. Review, CI &amp; Triage · 1x flake rerun</title>
-          <rect x="598.8" y="338" width="144" height="68" rx="8" class="c-mask"/>
-          <rect x="598.8" y="338" width="144" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(604.8 344) scale(0.6875)">
+          <rect x="608.4" y="338" width="144" height="68" rx="8" class="c-mask"/>
+          <rect x="608.4" y="338" width="144" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 6; --flow-node-name: archify-relay-node-6;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(614.4 344) scale(0.6875)">
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="670.8" y="369.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D2 · ci-watch &amp; Triage</text>
-          <text x="670.8" y="384.1" class="t-muted" font-size="8" text-anchor="middle">cubrid-ci · tcc · tcr</text>
-        <text x="670.8" y="396.9" class="t-messagebus" font-size="7" text-anchor="middle">1x flake rerun</text>
+          <text data-node-label="" x="680.4" y="369.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D2 · ci-watch &amp; Triage</text>
+          <text x="680.4" y="384.1" class="t-muted" font-size="8" text-anchor="middle">cubrid-ci · tcc · tcr</text>
+        <text x="680.4" y="396.9" class="t-messagebus" font-size="7" text-anchor="middle">1x flake rerun</text>
         </g>
 
         <g id="node-hermes" data-node-id="hermes" data-node-label="D3 · hermes-notify" tabindex="0" role="button" aria-label="Focus D3 · hermes-notify, SQLite outbox + dedupe, Autonomous Daemons › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="SQLite outbox + dedupe" data-node-tag="work-tracker" data-node-context="Autonomous Daemons › 3. Notify, Merge &amp; Cleanup">
           <title>D3 · hermes-notify · SQLite outbox + dedupe · Autonomous Daemons › 3. Notify, Merge &amp; Cleanup · work-tracker</title>
-          <rect x="842.4" y="338" width="120" height="68" rx="8" class="c-mask"/>
-          <rect x="842.4" y="338" width="120" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(848.4 344) scale(0.6875)">
+          <rect x="852" y="338" width="120" height="68" rx="8" class="c-mask"/>
+          <rect x="852" y="338" width="120" height="68" rx="8" class="c-messagebus" data-animate="node" style="--step: 7; --flow-node-name: archify-relay-node-9;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(858 344) scale(0.6875)">
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="902.4" y="369.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D3 · hermes-notify</text>
-          <text x="902.4" y="384.1" class="t-muted" font-size="8" text-anchor="middle">SQLite outbox + dedupe</text>
-        <text x="902.4" y="396.9" class="t-messagebus" font-size="7" text-anchor="middle">work-tracker</text>
+          <text data-node-label="" x="912" y="369.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D3 · hermes-notify</text>
+          <text x="912" y="384.1" class="t-muted" font-size="8" text-anchor="middle">SQLite outbox + dedupe</text>
+        <text x="912" y="396.9" class="t-messagebus" font-size="7" text-anchor="middle">work-tracker</text>
         </g>
 
         <g id="node-merge_handoff" data-node-id="merge_handoff" data-node-label="D4 · merge-handoff" tabindex="0" role="button" aria-label="Focus D4 · merge-handoff, TCs -&gt; Gate -&gt; Engine, Autonomous Daemons › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="messagebus" data-node-sublabel="TCs -&gt; Gate -&gt; Engine" data-node-context="Autonomous Daemons › 3. Notify, Merge &amp; Cleanup">
           <title>D4 · merge-handoff · TCs -&gt; Gate -&gt; Engine · Autonomous Daemons › 3. Notify, Merge &amp; Cleanup</title>
-          <rect x="1049.6" y="346" width="120" height="52" rx="8" class="c-mask"/>
-          <rect x="1049.6" y="346" width="120" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step: 11; --flow-node-name: archify-relay-node-13;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(1055.6 352) scale(0.6875)">
+          <rect x="1059.2" y="346" width="120" height="52" rx="8" class="c-mask"/>
+          <rect x="1059.2" y="346" width="120" height="52" rx="8" class="c-messagebus" data-animate="node" style="--step: 11; --flow-node-name: archify-relay-node-13;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="messagebus" class="semantic-sigil s-messagebus" transform="translate(1065.2 352) scale(0.6875)">
             <path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/>
             <circle cx="5" cy="4.5" r="1" class="sigil-fill"/>
             <circle cx="10.5" cy="8" r="1" class="sigil-fill"/>
             <circle cx="7" cy="11.5" r="1" class="sigil-fill"/>
           </g>
-          <text data-node-label="" x="1109.6" y="377.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D4 · merge-handoff</text>
-          <text x="1109.6" y="392.1" class="t-muted" font-size="8" text-anchor="middle">TCs -&gt; Gate -&gt; Engine</text>
+          <text data-node-label="" x="1119.2" y="377.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">D4 · merge-handoff</text>
+          <text x="1119.2" y="392.1" class="t-muted" font-size="8" text-anchor="middle">TCs -&gt; Gate -&gt; Engine</text>
         </g>
 
-        <g id="node-intake" data-node-id="intake" data-node-label="S1 · Intake &amp; Workenv" tabindex="0" role="button" aria-label="Focus S1 · Intake &amp; Workenv, worktree · xref · ports/SHM, Herdr Space &amp; CLIs › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="backend" data-node-sublabel="worktree · xref · ports/SHM" data-node-tag="pwd brief" data-node-context="Herdr Space &amp; CLIs › 1. Intake &amp; Draft">
-          <title>S1 · Intake &amp; Workenv · worktree · xref · ports/SHM · Herdr Space &amp; CLIs › 1. Intake &amp; Draft · pwd brief</title>
+        <g id="node-intake" data-node-id="intake" data-node-label="S1 · Intake &amp; Workenv" tabindex="0" role="button" aria-label="Focus S1 · Intake &amp; Workenv, worktree · xref · ports/SHM, hc Terminals &amp; CLIs › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="backend" data-node-sublabel="worktree · xref · ports/SHM" data-node-tag="pwd brief" data-node-context="hc Terminals &amp; CLIs › 1. Intake &amp; Draft">
+          <title>S1 · Intake &amp; Workenv · worktree · xref · ports/SHM · hc Terminals &amp; CLIs › 1. Intake &amp; Draft · pwd brief</title>
           <rect x="48" y="464" width="140" height="68" rx="8" class="c-mask"/>
           <rect x="48" y="464" width="140" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 1; --flow-node-name: archify-relay-node-1;" stroke-width="1.5"/>
           <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(54 470) scale(0.6875)">
@@ -1336,106 +1347,106 @@ opened. The complete license is preserved in
         <text x="118" y="523.1" class="t-backend" font-size="7" text-anchor="middle">pwd brief</text>
         </g>
 
-        <g id="node-build_draft" data-node-id="build_draft" data-node-label="S2 · Build &amp; Draft" tabindex="0" role="button" aria-label="Focus S2 · Build &amp; Draft, build · testkit · pr-create, Herdr Space &amp; CLIs › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="backend" data-node-sublabel="build · testkit · pr-create" data-node-tag="my-cubrid-docs" data-node-context="Herdr Space &amp; CLIs › 1. Intake &amp; Draft">
-          <title>S2 · Build &amp; Draft · build · testkit · pr-create · Herdr Space &amp; CLIs › 1. Intake &amp; Draft · my-cubrid-docs</title>
-          <rect x="273.2" y="464" width="136" height="68" rx="8" class="c-mask"/>
-          <rect x="273.2" y="464" width="136" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(279.2 470) scale(0.6875)">
+        <g id="node-build_draft" data-node-id="build_draft" data-node-label="S2 · Build &amp; Draft" tabindex="0" role="button" aria-label="Focus S2 · Build &amp; Draft, build · testkit · pr-create, hc Terminals &amp; CLIs › 1. Intake &amp; Draft" aria-pressed="false" data-node-kind="backend" data-node-sublabel="build · testkit · pr-create" data-node-tag="my-cubrid-docs" data-node-context="hc Terminals &amp; CLIs › 1. Intake &amp; Draft">
+          <title>S2 · Build &amp; Draft · build · testkit · pr-create · hc Terminals &amp; CLIs › 1. Intake &amp; Draft · my-cubrid-docs</title>
+          <rect x="282.8" y="464" width="136" height="68" rx="8" class="c-mask"/>
+          <rect x="282.8" y="464" width="136" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-2;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(288.8 470) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" x="341.2" y="496.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">S2 · Build &amp; Draft</text>
-          <text x="341.2" y="511" class="t-muted" font-size="7.9" text-anchor="middle">build · testkit · pr-create</text>
-        <text x="341.2" y="523.8" class="t-backend" font-size="7" text-anchor="middle">my-cubrid-docs</text>
+          <text data-node-label="" x="350.8" y="496.2" class="t-primary" font-size="11" font-weight="600" text-anchor="middle">S2 · Build &amp; Draft</text>
+          <text x="350.8" y="511" class="t-muted" font-size="7.9" text-anchor="middle">build · testkit · pr-create</text>
+        <text x="350.8" y="523.8" class="t-backend" font-size="7" text-anchor="middle">my-cubrid-docs</text>
         </g>
 
-        <g id="node-fix_loop" data-node-id="fix_loop" data-node-label="S3 · Tab 1 Fix Loop" tabindex="0" role="button" aria-label="Focus S3 · Tab 1 Fix Loop, comments-fetch -&gt; patch, Herdr Space &amp; CLIs › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="backend" data-node-sublabel="comments-fetch -&gt; patch" data-node-tag="reply &amp; push" data-node-context="Herdr Space &amp; CLIs › 2. Review, CI &amp; Triage">
-          <title>S3 · Tab 1 Fix Loop · comments-fetch -&gt; patch · Herdr Space &amp; CLIs › 2. Review, CI &amp; Triage · reply &amp; push</title>
-          <rect x="608.8" y="464" width="124" height="68" rx="8" class="c-mask"/>
-          <rect x="608.8" y="464" width="124" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(614.8 470) scale(0.6875)">
+        <g id="node-fix_loop" data-node-id="fix_loop" data-node-label="S3 · Worker Fix Loop" tabindex="0" role="button" aria-label="Focus S3 · Worker Fix Loop, comments-fetch -&gt; patch, hc Terminals &amp; CLIs › 2. Review, CI &amp; Triage" aria-pressed="false" data-node-kind="backend" data-node-sublabel="comments-fetch -&gt; patch" data-node-tag="reply &amp; push" data-node-context="hc Terminals &amp; CLIs › 2. Review, CI &amp; Triage">
+          <title>S3 · Worker Fix Loop · comments-fetch -&gt; patch · hc Terminals &amp; CLIs › 2. Review, CI &amp; Triage · reply &amp; push</title>
+          <rect x="614.4" y="464" width="132" height="68" rx="8" class="c-mask"/>
+          <rect x="614.4" y="464" width="132" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-7;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(620.4 470) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" x="670.8" y="495.2" class="t-primary" font-size="10.1" font-weight="600" text-anchor="middle">S3 · Tab 1 Fix Loop</text>
-          <text x="670.8" y="509.9" class="t-muted" font-size="8" text-anchor="middle">comments-fetch -&gt; patch</text>
-        <text x="670.8" y="522.7" class="t-backend" font-size="7" text-anchor="middle">reply &amp; push</text>
+          <text data-node-label="" x="680.4" y="495.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">S3 · Worker Fix Loop</text>
+          <text x="680.4" y="510.1" class="t-muted" font-size="8" text-anchor="middle">comments-fetch -&gt; patch</text>
+        <text x="680.4" y="522.9" class="t-backend" font-size="7" text-anchor="middle">reply &amp; push</text>
         </g>
 
-        <g id="node-cleanup" data-node-id="cleanup" data-node-label="S4 · Cleanup &amp; Reclaim" tabindex="0" role="button" aria-label="Focus S4 · Cleanup &amp; Reclaim, workenv reset + JIRA, Herdr Space &amp; CLIs › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="backend" data-node-sublabel="workenv reset + JIRA" data-node-tag="close tracker" data-node-context="Herdr Space &amp; CLIs › 3. Notify, Merge &amp; Cleanup">
-          <title>S4 · Cleanup &amp; Reclaim · workenv reset + JIRA · Herdr Space &amp; CLIs › 3. Notify, Merge &amp; Cleanup · close tracker</title>
-          <rect x="1037.6" y="464" width="144" height="68" rx="8" class="c-mask"/>
-          <rect x="1037.6" y="464" width="144" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-14;" stroke-width="1.5"/>
-          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(1043.6 470) scale(0.6875)">
+        <g id="node-cleanup" data-node-id="cleanup" data-node-label="S4 · Cleanup &amp; Reclaim" tabindex="0" role="button" aria-label="Focus S4 · Cleanup &amp; Reclaim, workenv reset + JIRA, hc Terminals &amp; CLIs › 3. Notify, Merge &amp; Cleanup" aria-pressed="false" data-node-kind="backend" data-node-sublabel="workenv reset + JIRA" data-node-tag="close tracker" data-node-context="hc Terminals &amp; CLIs › 3. Notify, Merge &amp; Cleanup">
+          <title>S4 · Cleanup &amp; Reclaim · workenv reset + JIRA · hc Terminals &amp; CLIs › 3. Notify, Merge &amp; Cleanup · close tracker</title>
+          <rect x="1047.2" y="464" width="144" height="68" rx="8" class="c-mask"/>
+          <rect x="1047.2" y="464" width="144" height="68" rx="8" class="c-backend" data-animate="node" style="--step: 12; --flow-node-name: archify-relay-node-14;" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="backend" class="semantic-sigil s-backend" transform="translate(1053.2 470) scale(0.6875)">
             <path d="M6 3 3 8l3 5M10 3l3 5-3 5"/>
           </g>
-          <text data-node-label="" x="1109.6" y="495.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">S4 · Cleanup &amp; Reclaim</text>
-          <text x="1109.6" y="510.1" class="t-muted" font-size="8" text-anchor="middle">workenv reset + JIRA</text>
-        <text x="1109.6" y="522.9" class="t-backend" font-size="7" text-anchor="middle">close tracker</text>
+          <text data-node-label="" x="1119.2" y="495.4" class="t-primary" font-size="10.3" font-weight="600" text-anchor="middle">S4 · Cleanup &amp; Reclaim</text>
+          <text x="1119.2" y="510.1" class="t-muted" font-size="8" text-anchor="middle">workenv reset + JIRA</text>
+        <text x="1119.2" y="522.9" class="t-backend" font-size="7" text-anchor="middle">close tracker</text>
         </g>
 
         <!-- Edge labels -->
         <g data-edge-from="build_draft" data-edge-to="h1_draft" data-edge-label="local draft ready" data-edge-key="0" data-edge-id="build-to-h1">
-          <rect x="295.4" y="299" width="91.6" height="14" rx="3" class="c-mask"/>
-          <text x="341.2" y="309" class="t-edge-security" font-size="8" text-anchor="middle">local draft ready</text>
+          <rect x="305" y="299" width="91.6" height="14" rx="3" class="c-mask"/>
+          <text x="350.8" y="309" class="t-edge-security" font-size="8" text-anchor="middle">local draft ready</text>
         </g>
         <g data-edge-from="discord" data-edge-to="h3_triage" data-edge-label="human reads" data-edge-key="1" data-edge-id="discord-to-h3">
-          <rect x="871" y="173" width="62.8" height="14" rx="3" class="c-mask"/>
-          <text x="902.4" y="183" class="t-edge-security" font-size="8" text-anchor="middle">human reads</text>
+          <rect x="880.6" y="173" width="62.8" height="14" rx="3" class="c-mask"/>
+          <text x="912" y="183" class="t-edge-security" font-size="8" text-anchor="middle">human reads</text>
         </g>
         <g data-edge-from="fix_loop" data-edge-to="pr_flow" data-edge-label="new HEAD -&gt; re-run" data-edge-key="2" data-edge-id="fix-to-prflow">
-          <rect x="486.8" y="478" width="96.39999999999999" height="14" rx="3" class="c-mask"/>
-          <text x="535" y="488" class="t-edge-dashed" font-size="8" text-anchor="middle">new HEAD -&gt; re-run</text>
+          <rect x="494.40000000000003" y="478" width="96.39999999999999" height="14" rx="3" class="c-mask"/>
+          <text x="542.6" y="488" class="t-edge-dashed" font-size="8" text-anchor="middle">new HEAD -&gt; re-run</text>
         </g>
         <g data-edge-from="github" data-edge-to="pr_flow" data-edge-label="PR &amp; CI events" data-edge-key="3" data-edge-id="github-to-prflow">
-          <rect x="422.59999999999997" y="295" width="77.2" height="14" rx="3" class="c-mask"/>
-          <text x="461.2" y="305" class="t-edge-emphasis" font-size="8" text-anchor="middle">PR &amp; CI events</text>
+          <rect x="432.2" y="295" width="77.2" height="14" rx="3" class="c-mask"/>
+          <text x="470.8" y="305" class="t-edge-emphasis" font-size="8" text-anchor="middle">PR &amp; CI events</text>
         </g>
         <g data-edge-from="h1_draft" data-edge-to="github" data-edge-label="push --draft PR" data-edge-key="4" data-edge-id="h1-to-github">
-          <rect x="372.2" y="160" width="82" height="14" rx="3" class="c-mask"/>
-          <text x="413.2" y="170" class="t-edge-emphasis" font-size="8" text-anchor="middle">push --draft PR</text>
+          <rect x="381.8" y="160" width="82" height="14" rx="3" class="c-mask"/>
+          <text x="422.8" y="170" class="t-edge-emphasis" font-size="8" text-anchor="middle">push --draft PR</text>
         </g>
         <g data-edge-from="h2_issue" data-edge-to="jira" data-edge-label="publish issue" data-edge-key="5" data-edge-id="h2-to-jira">
-          <rect x="430.3" y="50" width="72.4" height="14" rx="3" class="c-mask"/>
-          <text x="466.5" y="60" class="t-edge-security" font-size="8" text-anchor="middle">publish issue</text>
+          <rect x="407.90000000000003" y="50" width="72.4" height="14" rx="3" class="c-mask"/>
+          <text x="444.1" y="60" class="t-edge-security" font-size="8" text-anchor="middle">publish issue</text>
         </g>
         <g data-edge-from="h3_triage" data-edge-to="h4_merge" data-edge-label="ready to merge" data-edge-key="6" data-edge-id="h3-to-h4">
-          <rect x="968.4" y="100" width="77.2" height="14" rx="3" class="c-mask"/>
-          <text x="1007" y="110" class="t-edge-security" font-size="8" text-anchor="middle">ready to merge</text>
+          <rect x="978" y="100" width="77.2" height="14" rx="3" class="c-mask"/>
+          <text x="1016.6" y="110" class="t-edge-security" font-size="8" text-anchor="middle">ready to merge</text>
         </g>
         <g data-edge-from="h4_merge" data-edge-to="merge_handoff" data-edge-label="confirmed --yes" data-edge-key="7" data-edge-id="h4-to-handoff">
-          <rect x="1068.6" y="240" width="82" height="14" rx="3" class="c-mask"/>
-          <text x="1109.6" y="250" class="t-edge-emphasis" font-size="8" text-anchor="middle">confirmed --yes</text>
+          <rect x="1078.2" y="240" width="82" height="14" rx="3" class="c-mask"/>
+          <text x="1119.2" y="250" class="t-edge-emphasis" font-size="8" text-anchor="middle">confirmed --yes</text>
         </g>
         <g data-edge-from="merge_handoff" data-edge-to="cleanup" data-edge-label="merged -&gt; reclaim" data-edge-key="8" data-edge-id="handoff-to-cleanup">
-          <rect x="1063.8" y="421" width="91.6" height="14" rx="3" class="c-mask"/>
-          <text x="1109.6" y="431" class="t-muted" font-size="8" text-anchor="middle">merged -&gt; reclaim</text>
+          <rect x="1073.4" y="421" width="91.6" height="14" rx="3" class="c-mask"/>
+          <text x="1119.2" y="431" class="t-muted" font-size="8" text-anchor="middle">merged -&gt; reclaim</text>
         </g>
         <g data-edge-from="hermes" data-edge-to="discord" data-edge-label="deduped card" data-edge-key="9" data-edge-id="hermes-to-discord">
-          <rect x="868.6" y="295" width="67.6" height="14" rx="3" class="c-mask"/>
-          <text x="902.4" y="305" class="t-edge-dashed" font-size="8" text-anchor="middle">deduped card</text>
+          <rect x="878.2" y="295" width="67.6" height="14" rx="3" class="c-mask"/>
+          <text x="912" y="305" class="t-edge-dashed" font-size="8" text-anchor="middle">deduped card</text>
         </g>
-        <g data-edge-from="intake" data-edge-to="build_draft" data-edge-label="isolated Space" data-edge-key="10" data-edge-id="intake-to-build">
-          <rect x="192" y="478" width="77.2" height="14" rx="3" class="c-mask"/>
-          <text x="230.6" y="488" class="t-muted" font-size="8" text-anchor="middle">isolated Space</text>
+        <g data-edge-from="intake" data-edge-to="build_draft" data-edge-label="isolated workenv" data-edge-key="10" data-edge-id="intake-to-build">
+          <rect x="192" y="478" width="86.8" height="14" rx="3" class="c-mask"/>
+          <text x="235.4" y="488" class="t-muted" font-size="8" text-anchor="middle">isolated workenv</text>
         </g>
         <g data-edge-from="jira" data-edge-to="intake" data-edge-label="pull CBRD" data-edge-key="11" data-edge-id="jira-to-intake">
           <rect x="15.400000000000002" y="337" width="53.199999999999996" height="14" rx="3" class="c-mask"/>
           <text x="42" y="347" class="t-muted" font-size="8" text-anchor="middle">pull CBRD</text>
         </g>
         <g data-edge-from="pr_flow" data-edge-to="ci_triage" data-edge-label="classify run" data-edge-key="12" data-edge-id="prflow-to-triage">
-          <rect x="527.2" y="352" width="67.6" height="14" rx="3" class="c-mask"/>
-          <text x="561" y="362" class="t-muted" font-size="8" text-anchor="middle">classify run</text>
+          <rect x="536.8" y="352" width="67.6" height="14" rx="3" class="c-mask"/>
+          <text x="570.5999999999999" y="362" class="t-muted" font-size="8" text-anchor="middle">classify run</text>
         </g>
         <g data-edge-from="ci_triage" data-edge-to="fix_loop" data-edge-label="comments / defect" data-edge-key="13" data-edge-id="triage-to-fix">
-          <rect x="625" y="425" width="91.6" height="14" rx="3" class="c-mask"/>
-          <text x="670.8" y="435" class="t-edge-security" font-size="8" text-anchor="middle">comments / defect</text>
+          <rect x="634.6" y="425" width="91.6" height="14" rx="3" class="c-mask"/>
+          <text x="680.4" y="435" class="t-edge-security" font-size="8" text-anchor="middle">comments / defect</text>
         </g>
         <g data-edge-from="ci_triage" data-edge-to="h2_issue" data-edge-label="new bug?" data-edge-key="14" data-edge-id="triage-to-h2">
-          <rect x="646.5999999999999" y="236" width="48.4" height="14" rx="3" class="c-mask"/>
-          <text x="670.8" y="246" class="t-edge-security" font-size="8" text-anchor="middle">new bug?</text>
+          <rect x="656.1999999999999" y="236" width="48.4" height="14" rx="3" class="c-mask"/>
+          <text x="680.4" y="246" class="t-edge-security" font-size="8" text-anchor="middle">new bug?</text>
         </g>
         <g data-edge-from="ci_triage" data-edge-to="hermes" data-edge-label="status &amp; outcomes" data-edge-key="15" data-edge-id="triage-to-hermes">
-          <rect x="746.8" y="352" width="91.6" height="14" rx="3" class="c-mask"/>
-          <text x="792.5999999999999" y="362" class="t-muted" font-size="8" text-anchor="middle">status &amp; outcomes</text>
+          <rect x="756.4000000000001" y="352" width="91.6" height="14" rx="3" class="c-mask"/>
+          <text x="802.2" y="362" class="t-muted" font-size="8" text-anchor="middle">status &amp; outcomes</text>
         </g>
 
         <!-- Legend -->
@@ -1443,7 +1454,7 @@ opened. The complete license is preserved in
           <text x="20" y="560" class="t-primary" font-size="12" font-weight="650">Legend</text>
           <g data-legend-semantic-kind="backend" data-legend-x="20" data-legend-baseline="580" data-legend-width="123">
             <rect x="20" y="572" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
-            <text x="42" y="580" class="t-muted" font-size="7.5" font-weight="500">Herdr Space / CLI</text>
+            <text x="42" y="580" class="t-muted" font-size="7.5" font-weight="500">hc Terminal / CLI</text>
           </g>
           <g data-legend-semantic-kind="security" data-legend-x="150" data-legend-baseline="580" data-legend-width="85">
             <rect x="150" y="572" width="14" height="9" rx="2" class="c-security" stroke-width="1"/>

@@ -96,8 +96,8 @@
     {
       "id": "herdr",
       "type": "backend",
-      "label": "Herdr 4-Tier Spaces",
-      "sublabel": "Cmdr -> Space -> Tab -> Pane",
+      "label": "hc-commander (hcc)",
+      "sublabel": "grouped hc terminals · daemon",
       "tag": "cubrid-workenv",
       "pos": [
         640,
@@ -211,7 +211,7 @@
       "id": "intake-to-herdr",
       "from": "intake",
       "to": "herdr",
-      "label": "hcmd spawn",
+      "label": "hcc spawn",
       "variant": "emphasis"
     },
     {
@@ -253,7 +253,7 @@
       "id": "prci-to-herdr",
       "from": "pr_ci",
       "to": "herdr",
-      "label": "comments/defect -> Tab 1",
+      "label": "comments/defect -> worker",
       "variant": "dashed"
     },
     {
@@ -330,10 +330,10 @@
     },
     {
       "dot": "violet",
-      "title": "Single-Host Isolation & Herdr",
+      "title": "Single-Host Isolation & hc-commander",
       "items": [
         "cubrid-workenv allocates & reclaims TCP ports, SysV SHM keys, sockets, and DBs per worktree",
-        "Herdr enforces 8 sub-tabs and 4 worker AIs per Space while keeping orchestrator context lean"
+        "hc-commander coordinates flat/parented hc terminals (up to 50 live AIs) with PolicyGuard, CloseGate, and hcc-web"
       ]
     },
     {

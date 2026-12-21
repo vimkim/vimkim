@@ -32,7 +32,7 @@ Rust · C++ · Go · Linux
   <img alt="CLI-First Multi-Agent, Continuous Intake, and HITL Delivery Architecture" src="assets/workflow-overview-light.svg">
 </picture>
 
-*Architecture overview: external sources and doc repos, `daily-briefing` intake, `work-tracker` `pwd` session memory, `cubrid-workenv` single-host isolation, Herdr 4-tier orchestration, the PR/comment/CI/Discord/HITL loop, and `failure-tracker` self-improvement. Read the full deep dive in [docs/workflow.md](docs/workflow.md).*
+*Architecture overview: external sources and doc repos, `daily-briefing` intake, `work-tracker` `pwd` session memory, `cubrid-workenv` single-host isolation, `hc-commander` orchestration, the PR/comment/CI/Discord/HITL loop, and `failure-tracker` self-improvement. Read the full deep dive in [docs/workflow.md](docs/workflow.md).*
 
 ### Workflow tools & daemons
 
@@ -45,7 +45,7 @@ Rust · C++ · Go · Linux
 | [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) | CLI | Isolation | Allocates and reclaims per-worktree TCP ports, SysV SHM keys, install prefixes, and DBs on one host. |
 | [my-cubrid-skills](https://github.com/vimkim/my-cubrid-skills) · [my-skills](https://github.com/vimkim/my-skills) | Skills | Workflows | Reusable AI agent skills for CUBRID PR/CI/JIRA workflows, code review, work tracking, and handoffs. |
 | [cubrid-xref](https://github.com/vimkim/cubrid-xref) | CLI | Intake / PR | Cached two-way lookup between CUBRID GitHub PRs (engine & testcase repos) and CBRD JIRA issues. |
-| [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)* | Daemon | PR / Review | Orchestrates review state, `Tab 1` comment-fix loops, CI AND-Join gates, and confirmed follow-ups. |
+| [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) *(private)* | Daemon | PR / Review | Orchestrates review state, worker comment-fix loops, CI AND-Join gates, and confirmed follow-ups. |
 | [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch) | CLI | PR / Review | Exports inline review comments, review summaries, and discussion threads into context-rich Markdown. |
 | [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch) | Daemon · CLI | CI | Tracks requested CUBRID `gha-ci` runs in a local SQLite ledger for downstream triage and alerts. |
 | [cubrid-ci](https://github.com/vimkim/cubrid-ci) | CLI | CI | Inspects PR status and collects exact-commit GitHub Actions evidence for test failure analysis. |
