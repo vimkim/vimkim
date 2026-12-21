@@ -20,7 +20,7 @@ Rust · C++ · Go · Linux
 
 ## How I work
 
-- **Continuous intake & Herdr 4-tier orchestration**: `daily-briefing` pulls **Company JIRA**, **GitHub**, and `work-tracker` into `herdr-commander` (`Herdr Commander → Space Leads → Tab Leads → Pane Workers`), keeping orchestrator context lean while worker panes run builds and tests.
+- **Continuous intake & Herdr orchestration**: `daily-briefing` pulls **Company JIRA**, **GitHub**, and `work-tracker` into `hc-commander` (`hcc`), coordinating grouped `herdr-core` agent terminals with fail-closed policy guards, zero-token delta checks, and background supervision while keeping coordinator context lean.
 - **`pwd`-scoped session memory**: `work-tracker` acts like `claude-mem` for deterministic task state—persisting per-directory status, notes, and history in SQLite WAL and injecting a resume brief on `startup | clear | compact` so fresh or compacted sessions continue seamlessly.
 - **Single-server multi-env isolation**: `cubrid-worktree` and `cubrid-workenv` run parallel CUBRID branches on one Linux host by automatically allocating and reclaiming master/broker TCP ports, SysV shared memory (SHM), socket paths, install prefixes, and databases per worktree.
 - **Closed-loop PR, comment-fix, CI & issue escalation**: dedicated skills, CLIs, and `systemd --user` daemons handle review-comment fixes, CI failure triage, HITL bug escalation to **Company JIRA**, **Discord** notifications, and gated merges.
@@ -40,7 +40,7 @@ Rust · C++ · Go · Linux
 | --- | --- | --- | --- |
 | [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) *(private)* | Rules · Daemons | Intake / Rules | Habit rules (`sync-lock.toml` drift checks) plus `daily-briefing` intake and merge-handoff daemons. |
 | [work-tracker](https://github.com/vimkim/work-tracker) | CLI · Web | Memory | Persists `pwd`-scoped task state in SQLite WAL and injects resume briefs on `startup` / `clear` / `compact`. |
-| [herdr-commander](https://github.com/vimkim/herdr-commander) | CLI · Skill | Orchestration | `hcmd` CLI and skill for dispatching and harvesting Herdr 4-tier Spaces asynchronously. |
+| [hc-commander](https://github.com/vimkim/hc-commander) | CLI · Daemon · Web · Skill | Orchestration | `hcc` CLI, background supervision daemon, status web UI, and plugin host for orchestrating `herdr-core` agent terminals. |
 | [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) | CLI · Skill | Isolation | Manages ticket-first CUBRID Git worktrees, PR review checkouts, and Herdr workspaces/tabs. |
 | [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) | CLI | Isolation | Allocates and reclaims per-worktree TCP ports, SysV SHM keys, install prefixes, and DBs on one host. |
 | [my-cubrid-skills](https://github.com/vimkim/my-cubrid-skills) · [my-skills](https://github.com/vimkim/my-skills) | Skills | Workflows | Reusable AI agent skills for CUBRID PR/CI/JIRA workflows, code review, work tracking, and handoffs. |
@@ -109,7 +109,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [failure-tracker](https://github.com/vimkim/failure-tracker) <sub>updated 2026-11-30</sub> — SQLite ledger and CLI for tracking recurring workflow, skill, hook, and tool failures so parallel agents can fix root causes structurally
 - [gh-pr-comments-fetch](https://github.com/vimkim/gh-pr-comments-fetch) <sub>updated 2026-07-28</sub> — Export GitHub pull request comments into context-rich Markdown for AI-assisted review workflows
 - [grill-tui](https://github.com/vimkim/grill-tui) <sub>updated 2026-12-15</sub> — Terminal worksheet for quickly answering numbered AI questions and copying the responses back to chat
-- [herdr-commander](https://github.com/vimkim/herdr-commander) <sub>updated 2026-12-18</sub> — `hcmd` CLI and agent skill for inspecting and orchestrating Herdr workspaces through their first tab
+- [hc-commander](https://github.com/vimkim/hc-commander) <sub>updated 2026-12-21</sub> — Orchestration CLI (`hcc`), background supervision daemon, status web UI (`hcc-web`), and plugin host for `herdr-core` agent terminals
 - [herdr-next-to-current](https://github.com/vimkim/herdr-next-to-current) <sub>updated 2026-12-10</sub> — Python helper for creating adjacent Herdr Spaces and interactively reordering workspaces
 - [hermes-notify](https://github.com/vimkim/hermes-notify) <sub>updated 2026-12-17</sub> — Shared Discord outbox, kind-based channel router, and standalone `cubrid-ci-watch` event notifier
 - [lsp-cli](https://github.com/vimkim/lsp-cli) <sub>updated 2025-12-31</sub> — CLI LSP client for simple querying and LLM automation (WIP)
@@ -156,6 +156,7 @@ CUBRID CI is moving away from CircleCI; the older Markdown uploader is also depr
 - [codex-view](https://github.com/vimkim/codex-view) <sub>updated 2026-10-22</sub> — Deprecated; use [herdr](https://github.com/herdrdev/herdr) and [herdr-web-ui](https://github.com/devswha/herdr-web-ui) instead to manage and view agent sessions
 - [cubrid-circleci-failcases-fetcher](https://github.com/vimkim/cubrid-circleci-failcases-fetcher) <sub>updated 2026-03-25</sub> — CircleCI fail cases fetcher for CUBRID
 - [cubrid-ini-fzf](https://github.com/vimkim/cubrid-ini-fzf) <sub>updated 2026-10-22</sub> — Deprecated; use [cubrid-conf-tui](https://github.com/vimkim/cubrid-conf-tui) instead. The replacement currently edits `[common]`; broader section support is planned
+- [herdr-commander](https://github.com/vimkim/herdr-commander) <sub>updated 2026-12-21</sub> — Deprecated; use [hc-commander](https://github.com/vimkim/hc-commander) instead for `herdr-core` (`hc`) multi-agent orchestration
 - [icsql-rs](https://github.com/vimkim/icsql-rs) <sub>updated 2025-10-19</sub> — Archived interactive CSQL prototype in Rust; use [csql-future](https://github.com/vimkim/csql-future) instead
 - [md-to-jira-uploader](https://github.com/vimkim/md-to-jira-uploader) <sub>updated 2026-10-22</sub> — Markdown to JIRA uploader for jira.cubrid.org
 
