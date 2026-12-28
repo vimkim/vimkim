@@ -129,7 +129,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [patchers](https://github.com/vimkim/patchers) <sub>updated 2026-12-10</sub> — TUI for interactively reviewing and slicing large diff/patch files
 - [playground](https://github.com/vimkim/playground) <sub>updated 2026-10-31</sub> — Terminal dodge games in Go, Python, and Rust, plus Go and Rust concurrency examples
 - [simdscan](https://github.com/vimkim/simdscan) <sub>updated 2026-12-10</sub> — Rust CLI that classifies SSE, AVX, and AVX-512 instructions in x86-64 binaries
-- [skewnessInvestmentHorizon](https://github.com/vimkim/skewnessInvestmentHorizon) <sub>updated 2026-12-28</sub> — Immutable 2017 McGill finance research archive paired with a 2026 SQLite + DuckDB revalidation of U.S. stock return skewness across investment horizons
+- [skewness-horizon-revisited](https://github.com/vimkim/skewness-horizon-revisited) <sub>updated 2026-12-28</sub> — Immutable 2017 McGill finance research archive paired with a 2026 SQLite + DuckDB revalidation of U.S. stock return skewness across investment horizons
 - [zellij-new-tab-next-to-current](https://github.com/vimkim/zellij-new-tab-next-to-current) <sub>updated 2026-12-10</sub> — Zellij plugin to open new tabs next to the current tab
 - [dirpick](https://github.com/vimkim/dirpick) <sub>updated 2026-12-10</sub> — Rust TUI for file, directory, and content search with syntax previews, shell navigation, and editor integration
 
