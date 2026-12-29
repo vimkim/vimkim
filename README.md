@@ -119,6 +119,8 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### Other projects
 
+- [colemak-krw](https://github.com/vimkim/colemak-krw) <sub>updated 2026-12-29</sub> — Native Windows TSF IME in Rust offering Colemak and Colemakp layouts with Korean Dubeolsik across four immutable DLL variants
+- [colemakp](https://github.com/vimkim/colemakp) <sub>updated 2026-12-29</sub> — OS-agnostic ANSI-104 keyboard layout SSOT swapping the number row and bracket keys for unshifted programming symbols
 - [depthlog-cpp](https://github.com/vimkim/depthlog-cpp) <sub>updated 2026-01-21</sub> — Depth logging library in C++
 - [depthlog-rust](https://github.com/vimkim/depthlog-rust) <sub>updated 2026-01-16</sub> — Depth logging library in Rust (WIP)
 - [jql-tui](https://github.com/vimkim/jql-tui) <sub>updated 2026-11-05</sub> — Terminal Jira query builder with nested AND/OR groups, live JQL and Korean explanations, saved queries, and OSC 52 clipboard support
