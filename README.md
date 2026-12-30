@@ -108,7 +108,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 ### Storage inspectors (Volmap)
 
 - [volmap](https://github.com/vimkim/volmap) <sub>updated 2026-12-29</sub> — Read-only offline explorer for CUBRID volumes, pages, files, and records through a TUI, CLI, and web viewer
-- [volmap-sqlite](https://github.com/vimkim/volmap-sqlite) <sub>updated 2026-12-29</sub> — Read-only SQLite storage inspector with a page atlas, schema flow, and B-tree and overflow inspection
+- [volmap-sqlite](https://github.com/vimkim/volmap-sqlite) <sub>updated 2026-12-30</sub> — Read-only SQLite storage inspector with a page atlas, schema flow, and B-tree and overflow inspection
 
 ### CUBRID SQL shell, LSP & editors
 
@@ -182,7 +182,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### CUBRID docs, scripts & workflow rules
 
-- [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) <sub>updated 2026-12-29</sub> — Executable Lean 4 model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design
+- [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) <sub>updated 2026-12-30</sub> — Executable Lean 4 model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design
 - [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-30</sub> — CUBRID-related utility scripts and settings (private)
 - [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-30</sub> — Personal knowledge base of CUBRID design notes and architecture docs
 - [my-cubrid-doxygen](https://github.com/vimkim/my-cubrid-doxygen) <sub>updated 2025-09-15</sub> — Personal Doxygen config for CUBRID source
@@ -200,7 +200,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [hc-commander-cubrid](https://github.com/vimkim/hc-commander-cubrid) <sub>updated 2026-12-30</sub> — CUBRID workflow plugin for `hc-commander` adding policy guards, CI patrol signals, provisioners, and close gates (private)
 - [herdr-next-to-current](https://github.com/vimkim/herdr-next-to-current) <sub>updated 2026-12-29</sub> — Python helper for creating adjacent Herdr Spaces and interactively reordering workspaces
 - [hermes-notify](https://github.com/vimkim/hermes-notify) <sub>updated 2026-12-29</sub> — Shared Discord outbox, kind-based channel router, and standalone `cubrid-ci-watch` event notifier
-- [work-tracker](https://github.com/vimkim/work-tracker) <sub>updated 2026-12-29</sub> — Agent-friendly status ledger for parallel and long-running work (Rust CLI + read-only dashboard)
+- [work-tracker](https://github.com/vimkim/work-tracker) <sub>updated 2026-12-30</sub> — Agent-friendly status ledger for parallel and long-running work (Rust CLI + read-only dashboard)
 
 #### Agent skills & interactive helpers
 
@@ -241,7 +241,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [ledtui](https://github.com/vimkim/ledtui) <sub>updated 2026-12-29</sub> — Go TUI and CLI for controlling MSI Mystic Light motherboard ARGB headers over Linux `hidraw`
 - [my-docs](https://github.com/vimkim/my-docs) <sub>updated 2026-12-29</sub> — Technical guides on Linux performance, code analysis, and development workflows
 - [playground](https://github.com/vimkim/playground) <sub>updated 2026-10-31</sub> — Terminal dodge games in Go, Python, and Rust, plus Go and Rust concurrency examples
-- [simdscan](https://github.com/vimkim/simdscan) <sub>updated 2026-12-29</sub> — Rust CLI that classifies SSE, AVX, and AVX-512 instructions in x86-64 binaries
+- [simdscan](https://github.com/vimkim/simdscan) <sub>updated 2026-12-30</sub> — Rust CLI that classifies SSE, AVX, and AVX-512 instructions in x86-64 binaries
 - [skewness-horizon-revisited](https://github.com/vimkim/skewness-horizon-revisited) <sub>updated 2026-12-29</sub> — Immutable 2017 McGill finance research archive paired with a 2026 SQLite + DuckDB revalidation of U.S. stock return skewness across investment horizons
 
 ### Dotfiles, desktop & personal sites
