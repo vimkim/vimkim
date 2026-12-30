@@ -1,12 +1,45 @@
-# vimkim
+# Daehyun Kim (`vimkim`)
 
-Neovim + LazyVim user and CLI/TUI maniac. I work on CUBRID and build tools for database debugging, CI investigation, and AI-assisted development.
+Database Engine Engineer at [CUBRID](https://github.com/CUBRID/cubrid) focused on C/C++ storage internals, WAL crash durability, buffer-pool concurrency, formal verification (TLA+ / Lean 4), and Rust systems tooling.
 
-Rust · C++ · Go · Linux
+C++ · C · Rust · Python · Go · Linux
 
 [CV (vimkim.dev)](https://vimkim.dev) · [Blog (blog.vimkim.dev)](https://blog.vimkim.dev)
 
+## Production DBMS engineering
+
+220+ merged pull requests and 381+ pull request reviews in [CUBRID/cubrid](https://github.com/CUBRID/cubrid) (1.4M-LOC C/C++ DBMS) since May 2024.
+
+| Area | Highlights & measured impact |
+| --- | --- |
+| **Out-of-Row Overflow Storage (OOS)** | Led OOS architecture into `develop` ([#7990](https://github.com/CUBRID/cubrid/pull/7990), 183 files, +44.9K/-1.1K LOC) with 24-byte inline stubs, 3-tier `OOS_BESTSPACE_CACHE`, WAL recovery, HA, and TDE. Replaced reversible deletes with ADR-0008 postpone-only reclamation ([#8434](https://github.com/CUBRID/cubrid/pull/8434)) and chain reuse (`#8559`, `#8956`), cutting 8 KB `UPDATE` CPU instructions to `0.15x` (I/O) / `0.28x` (warm) while verifying 3 safety invariants and liveness in **TLA+**. |
+| **WAL Crash Durability & Recovery** | Fixed a `logpb_flush_pages()` boundary condition ([#8642](https://github.com/CUBRID/cubrid/pull/8642), +2/-7 lines) eliminating `20/20` lost acknowledged commits under `SIGKILL` crash tests with unchanged `fsync`/commit rate. Restored permanent-volume `fsync` on checkpoints when `double_write_buffer_size=0` ([#7521](https://github.com/CUBRID/cubrid/pull/7521), verified via `strace`) and backported across 10.2–11.4. |
+| **Buffer-Pool Concurrency** | Eliminated LRU frame leaks from refused conditional latches ([#8753](https://github.com/CUBRID/cubrid/pull/8753), `57–167 → 0` stranded frames out of 1,024) and resolved a 300s vacuum-vs-insert page-latch deadlock (`#8350`). |
+| **Vector Search & SIMD** | Built `DB_TYPE_VECTOR`, SQL distance operators, and `CREATE VECTOR INDEX` DDL (`#5693`, `#6117`). Profiled `usearch` `metric_cos_gt` at >69% of `perf` CPU samples and enabled per-target AVX2 SIMD vectorization ([#6350](https://github.com/CUBRID/cubrid/pull/6350), verified via `objdump`). |
+| **Formal Verification** | Executable **Lean 4** model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design ([cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification)), alongside TLA+ safety and liveness verification for OOS reclamation. |
+
+**Talks**: *Rebuilding a 10-Year Neovim Workflow for the Coding-Agent Era* (**VIMRC 2026**) · *Improving Large-Column Storage Architecture in CUBRID* (**CUBRID Engineering 2025**) — slides, videos, and full CV at [vimkim.dev](https://vimkim.dev).
+
 ## Selected projects
+
+### Storage, binaries & systems tooling
+
+| Project | What it helps with |
+| --- | --- |
+| [volmap-sqlite](https://github.com/vimkim/volmap-sqlite) · [volmap](https://github.com/vimkim/volmap) | Inspect SQLite and CUBRID volumes, pages, B-trees, overflow chains, and records offline through a TUI, CLI, or web viewer. |
+| [simdscan](https://github.com/vimkim/simdscan) | Rust CLI (`crates.io`) that classifies SSE, AVX, and AVX-512 instructions in x86-64 binaries. |
+| [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) | Executable Lean 4 model, correctness proofs, and counterexamples for a CUBRID B-tree radix sort design. |
+| [hc-commander](https://github.com/vimkim/hc-commander) · [work-tracker](https://github.com/vimkim/work-tracker) | Multi-agent `herdr-core` orchestrator (CLI, daemon, web UI, plugin host) and Rust SQLite WAL task ledger. |
+
+### CUBRID SQL, CI & Jira developer tools
+
+| Project | What it helps with |
+| --- | --- |
+| [csql-future](https://github.com/vimkim/csql-future) | Add searchable SQL history, schema-aware completion, and multiline editing to CSQL. |
+| [cubrid-language-tools](https://github.com/vimkim/cubrid-language-tools) · [cubrid.nvim](https://github.com/vimkim/cubrid.nvim) · [cubrid-vscode](https://github.com/vimkim/cubrid-vscode) | Shared CUBRID SQL LSP/engine with highlighting, completion, and diagnostics in Neovim and VS Code (public alpha). |
+| [cubrid-conf-tui](https://github.com/vimkim/cubrid-conf-tui) | Find and edit CUBRID `[common]` settings with fuzzy search and offline parameter metadata. |
+| [cubrid-gha-monitor](https://github.com/vimkim/cubrid-gha-monitor) | Track CUBRID GitHub Actions runner queues and estimated job start and finish times. |
+| [jql-tui](https://github.com/vimkim/jql-tui) | Build Jira queries with nested AND/OR groups, live JQL previews, and Korean explanations. |
 
 ### Colemak + Korean input stack
 
@@ -17,22 +50,6 @@ I maintain an OS-agnostic Colemak-for-programmers layout specification (`colemak
 | [colemakp](https://github.com/vimkim/colemakp) | OS-agnostic ANSI-104 layout SSOT (`spec/colemakp.json`) with global Windows (`KbdLayerDescriptor` DLLs) and Linux (pure XKB) implementations. |
 | [colemak-hangul-win](https://github.com/vimkim/colemak-hangul-win) | Native Windows TSF IME in Rust (4 immutable DLL variants) pairing Colemak / Colemakp with Korean Dubeolsik and `Right Alt` switching. |
 | [colemak-hangul-linux](https://github.com/vimkim/colemak-hangul-linux) | Linux XKB layouts (`fcitx5` and `kime`) and Python/`uv` CLI pairing Colemak / Colemakp with Korean Dubeolsik and `Right Alt` switching. |
-
-### CUBRID & SQLite tooling
-
-| Project | What it helps with |
-| --- | --- |
-| [volmap](https://github.com/vimkim/volmap) · [volmap-sqlite](https://github.com/vimkim/volmap-sqlite) | Inspect CUBRID and SQLite volumes, pages, B-trees, and records offline through a TUI, CLI, or web viewer. |
-| [csql-future](https://github.com/vimkim/csql-future) | Add searchable SQL history, schema-aware completion, and multiline editing to CSQL. |
-| [cubrid-language-tools](https://github.com/vimkim/cubrid-language-tools) · [cubrid.nvim](https://github.com/vimkim/cubrid.nvim) · [cubrid-vscode](https://github.com/vimkim/cubrid-vscode) | Shared CUBRID SQL LSP/engine with highlighting, completion, and diagnostics in Neovim and VS Code (public alpha). |
-| [cubrid-conf-tui](https://github.com/vimkim/cubrid-conf-tui) | Find and edit CUBRID `[common]` settings with fuzzy search and offline parameter metadata. |
-
-### CI & Jira developer tools
-
-| Project | What it helps with |
-| --- | --- |
-| [cubrid-gha-monitor](https://github.com/vimkim/cubrid-gha-monitor) | Track CUBRID GitHub Actions runner queues and estimated job start and finish times. |
-| [jql-tui](https://github.com/vimkim/jql-tui) | Build Jira queries with nested AND/OR groups, live JQL previews, and Korean explanations. |
 
 ## How I work
 
