@@ -169,7 +169,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-28</sub> — CUBRID-related utility scripts and settings
 - [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-29</sub> — Personal knowledge base of CUBRID design notes and architecture docs
 - [my-cubrid-doxygen](https://github.com/vimkim/my-cubrid-doxygen) <sub>updated 2025-09-15</sub> — Personal Doxygen config for CUBRID source
-- [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira) <sub>updated 2026-12-29</sub> — CUBRID JIRA issues and drafts in Markdown
+- [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira) <sub>updated 2026-12-30</sub> — CUBRID JIRA issues and drafts in Markdown
 - [my-cubrid-page-buffer-seminar](https://github.com/vimkim/my-cubrid-page-buffer-seminar) <sub>updated 2026-12-29</sub> — Bilingual CUBRID page-buffer seminar, English maintainer guide, and source-grounded evidence
 - [my-cubrid-wiki](https://github.com/vimkim/my-cubrid-wiki) <sub>updated 2026-12-29</sub> — Korean CUBRID architecture wiki, web viewer, periodic CodeWiki updater, study cards, and agent skill (private)
 - [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) <sub>updated 2026-12-29</sub> — Single source of truth for personal CUBRID work habits, `sync-lock.toml` drift checks, and tracked automations (private)
@@ -180,7 +180,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 - [failure-tracker](https://github.com/vimkim/failure-tracker) <sub>updated 2026-12-29</sub> — SQLite ledger and CLI for tracking recurring workflow, skill, hook, and tool failures so parallel agents can fix root causes structurally
 - [hc-commander](https://github.com/vimkim/hc-commander) <sub>updated 2026-12-29</sub> — Orchestration CLI (`hcc`), background supervision daemon, status web UI (`hcc-web`), and plugin host for `herdr-core` agent terminals
-- [hc-commander-cubrid](https://github.com/vimkim/hc-commander-cubrid) <sub>updated 2026-12-29</sub> — CUBRID workflow plugin for `hc-commander` adding policy guards, CI patrol signals, provisioners, and close gates (private)
+- [hc-commander-cubrid](https://github.com/vimkim/hc-commander-cubrid) <sub>updated 2026-12-30</sub> — CUBRID workflow plugin for `hc-commander` adding policy guards, CI patrol signals, provisioners, and close gates (private)
 - [herdr-next-to-current](https://github.com/vimkim/herdr-next-to-current) <sub>updated 2026-12-29</sub> — Python helper for creating adjacent Herdr Spaces and interactively reordering workspaces
 - [hermes-notify](https://github.com/vimkim/hermes-notify) <sub>updated 2026-12-29</sub> — Shared Discord outbox, kind-based channel router, and standalone `cubrid-ci-watch` event notifier
 - [work-tracker](https://github.com/vimkim/work-tracker) <sub>updated 2026-12-29</sub> — Agent-friendly status ledger for parallel and long-running work (Rust CLI + read-only dashboard)
@@ -230,7 +230,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 ### Dotfiles, desktop & personal sites
 
 - [blog](https://github.com/vimkim/blog) <sub>updated 2026-12-29</sub> — Bilingual Korean and English technical blog built with Astro 5 and deployed to GitHub Pages
-- [dotfiles](https://github.com/vimkim/dotfiles) <sub>updated 2026-12-29</sub> — Personal Linux dotfiles managed with chezmoi for Nushell, Zsh, terminal tools, and shared scripts
+- [dotfiles](https://github.com/vimkim/dotfiles) <sub>updated 2026-12-30</sub> — Personal Linux dotfiles managed with chezmoi for Nushell, Zsh, terminal tools, and shared scripts
 - [dotfiles-windows](https://github.com/vimkim/dotfiles-windows) <sub>updated 2026-12-29</sub> — Windows-native dotfiles managed with chezmoi without requiring Bash or WSL
 - [vimkim.github.io](https://github.com/vimkim/vimkim.github.io) <sub>updated 2026-12-29</sub> — Static bilingual CV site (`vimkim.dev`) compiled from a single validated YAML source
 - [wallpaper-deliberate-practice](https://github.com/vimkim/wallpaper-deliberate-practice) <sub>updated 2026-12-29</sub> — Per-monitor pixel-exact HTML/CSS wallpaper renderer and Windows desktop/lock-screen applier
