@@ -1,6 +1,6 @@
 # Daehyun Kim (`vimkim`)
 
-Database Engine Engineer at [CUBRID](https://github.com/CUBRID/cubrid) focused on C/C++ storage internals, WAL crash durability, buffer-pool concurrency, formal verification (TLA+ / Lean 4), and Rust systems tooling.
+Database Engine Engineer at [CUBRID](https://github.com/CUBRID/cubrid) focused on C/C++ storage internals, WAL crash durability, buffer-pool concurrency, vector search, and Rust systems tooling.
 
 C++ · C · Rust · Python · Go · Linux
 
@@ -12,11 +12,10 @@ C++ · C · Rust · Python · Go · Linux
 
 | Area | Highlights & measured impact |
 | --- | --- |
-| **Out-of-Row Overflow Storage (OOS)** | Led OOS architecture into `develop` ([#7990](https://github.com/CUBRID/cubrid/pull/7990), 183 files, +44.9K/-1.1K LOC) with 24-byte inline stubs, 3-tier `OOS_BESTSPACE_CACHE`, WAL recovery, HA, and TDE. Replaced reversible deletes with ADR-0008 postpone-only reclamation ([#8434](https://github.com/CUBRID/cubrid/pull/8434)) and chain reuse (`#8559`, `#8956`), cutting 8 KB `UPDATE` CPU instructions to `0.15x` (I/O) / `0.28x` (warm) while verifying 3 safety invariants and liveness in **TLA+**. |
+| **Out-of-Row Overflow Storage (OOS)** | Led OOS architecture into `develop` ([#7990](https://github.com/CUBRID/cubrid/pull/7990), 183 files, +44.9K/-1.1K LOC) with 24-byte inline stubs, 3-tier `OOS_BESTSPACE_CACHE`, WAL recovery, HA, and TDE. Replaced reversible deletes with ADR-0008 postpone-only reclamation ([#8434](https://github.com/CUBRID/cubrid/pull/8434)) and chain reuse (`#8559`, `#8956`), cutting 8 KB `UPDATE` CPU instructions to `0.15x` (I/O) / `0.28x` (warm), with TLA+ model checks for reclamation safety and liveness. |
 | **WAL Crash Durability & Recovery** | Fixed a `logpb_flush_pages()` boundary condition ([#8642](https://github.com/CUBRID/cubrid/pull/8642), +2/-7 lines) eliminating `20/20` lost acknowledged commits under `SIGKILL` crash tests with unchanged `fsync`/commit rate. Restored permanent-volume `fsync` on checkpoints when `double_write_buffer_size=0` ([#7521](https://github.com/CUBRID/cubrid/pull/7521), verified via `strace`) and backported across 10.2–11.4. |
 | **Buffer-Pool Concurrency** | Eliminated LRU frame leaks from refused conditional latches ([#8753](https://github.com/CUBRID/cubrid/pull/8753), `57–167 → 0` stranded frames out of 1,024) and resolved a 300s vacuum-vs-insert page-latch deadlock (`#8350`). |
 | **Vector Search & SIMD** | Built `DB_TYPE_VECTOR`, SQL distance operators, and `CREATE VECTOR INDEX` DDL (`#5693`, `#6117`). Profiled `usearch` `metric_cos_gt` at >69% of `perf` CPU samples and enabled per-target AVX2 SIMD vectorization ([#6350](https://github.com/CUBRID/cubrid/pull/6350), verified via `objdump`). |
-| **Formal Verification** | Executable **Lean 4** model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design ([cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification)), alongside TLA+ safety and liveness verification for OOS reclamation. |
 
 **Talks**: *Rebuilding a 10-Year Neovim Workflow for the Coding-Agent Era* (**VIMRC 2026**) · *Improving Large-Column Storage Architecture in CUBRID* (**CUBRID Engineering 2025**) — slides, videos, and full CV at [vimkim.dev](https://vimkim.dev).
 
@@ -28,7 +27,6 @@ C++ · C · Rust · Python · Go · Linux
 | --- | --- |
 | [volmap-sqlite](https://github.com/vimkim/volmap-sqlite) · [volmap](https://github.com/vimkim/volmap) | Inspect SQLite and CUBRID volumes, pages, B-trees, overflow chains, and records offline through a TUI, CLI, or web viewer. |
 | [simdscan](https://github.com/vimkim/simdscan) | Rust CLI (`crates.io`) that classifies SSE, AVX, and AVX-512 instructions in x86-64 binaries. |
-| [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) | Executable Lean 4 model, correctness proofs, and counterexamples for a CUBRID B-tree radix sort design. |
 | [hc-commander](https://github.com/vimkim/hc-commander) · [work-tracker](https://github.com/vimkim/work-tracker) | Multi-agent `herdr-core` orchestrator (CLI, daemon, web UI, plugin host) and Rust SQLite WAL task ledger. |
 
 ### CUBRID SQL, CI & Jira developer tools
@@ -182,7 +180,6 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### CUBRID docs, scripts & workflow rules
 
-- [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) <sub>updated 2026-12-30</sub> — Executable Lean 4 model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design
 - [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-30</sub> — CUBRID-related utility scripts and settings (private)
 - [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-30</sub> — Personal knowledge base of CUBRID design notes and architecture docs
 - [my-cubrid-doxygen](https://github.com/vimkim/my-cubrid-doxygen) <sub>updated 2025-09-15</sub> — Personal Doxygen config for CUBRID source
