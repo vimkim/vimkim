@@ -205,6 +205,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [lazydiff-py](https://github.com/vimkim/lazydiff-py) <sub>updated 2025-08-18</sub> — Interactive diff/patch TUI for two directories (WIP)
 - [patchers](https://github.com/vimkim/patchers) <sub>updated 2026-12-29</sub> — TUI for interactively reviewing and slicing large diff/patch files
 - [pathfinder-tui](https://github.com/vimkim/pathfinder-tui) <sub>updated 2026-12-29</sub> — Rust TUI (`pafi`) for finding file paths and `path:line` references and copying them to the clipboard for AI prompts
+- [shell-live-complete](https://github.com/vimkim/shell-live-complete) <sub>updated 2026-12-30</sub> — Nushell-like live-filtering Carapace completion for Bash (minimal `ble.sh` or `fzf` fallback) and Zsh (`zsh/complist`)
 - [zellij-new-tab-next-to-current](https://github.com/vimkim/zellij-new-tab-next-to-current) <sub>updated 2026-12-29</sub> — Zellij plugin to open new tabs next to the current tab
 
 #### Jira & Git utilities
