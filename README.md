@@ -119,13 +119,13 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### CUBRID CI & testcase triage
 
-- [cubrid-ci](https://github.com/vimkim/cubrid-ci) <sub>updated 2026-12-29</sub> — Reports CUBRID pull-request status and collects exact-commit GitHub Actions evidence for `test_medium`, `test_sql`, and `test_shell` analysis
+- [cubrid-ci](https://github.com/vimkim/cubrid-ci) <sub>updated 2026-12-30</sub> — Reports CUBRID pull-request status and collects exact-commit GitHub Actions evidence for `test_medium`, `test_sql`, and `test_shell` analysis
 - [cubrid-ci-watch](https://github.com/vimkim/cubrid-ci-watch) <sub>updated 2026-12-29</sub> — Tracks requested CUBRID `gha-ci` runs in a local SQLite ledger without triggering, cancelling, or notifying
 - [cubrid-gha-monitor](https://github.com/vimkim/cubrid-gha-monitor) <sub>updated 2026-12-29</sub> — Local dashboard for CUBRID GitHub Actions jobs, runner queues, and estimated start and finish times
 - [cubrid-qahome](https://github.com/vimkim/cubrid-qahome) <sub>updated 2026-11-28</sub> — Python CLI for authenticated fetching and offline parsing of CUBRID QA portal pages (private)
 - [cubrid-tc-chronicle](https://github.com/vimkim/cubrid-tc-chronicle) <sub>updated 2026-12-29</sub> — CLI and read-only web UI for searching testcase failure history across CUBRID commits and GitHub Actions runs
 - [cubrid-tc-health](https://github.com/vimkim/cubrid-tc-health) <sub>updated 2026-12-29</sub> — Web dashboard, REST API, CLI, and agent skill tracking per-commit confirmed failing, flaky, and repeated CUBRID testcases (private)
-- [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry) <sub>updated 2026-12-29</sub> — Curated per-testcase CI knowledge for CUBRID: failure signatures, issue links, notes, and human-approved known-issue rules
+- [cubrid-tc-registry](https://github.com/vimkim/cubrid-tc-registry) <sub>updated 2026-12-30</sub> — Curated per-testcase CI knowledge for CUBRID: failure signatures, issue links, notes, and human-approved known-issue rules
 - [cubrid-test-ai-reporter](https://github.com/vimkim/cubrid-test-ai-reporter) <sub>updated 2026-03-23</sub> — AI-powered test result reporter for CUBRID
 
 ### CUBRID PR, JIRA & Teams automation
@@ -135,7 +135,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [cubrid-dev2-pr](https://github.com/vimkim/cubrid-dev2-pr) <sub>updated 2026-12-29</sub> — CLI/TUI for tracking open CUBRID Dev2 teammate PRs with approval progress and review state
 - [cubrid-jira](https://github.com/vimkim/cubrid-jira) <sub>updated 2026-12-29</sub> — Provides `cubrid-jira-search` utility for AI agent skills and automation
 - [cubrid-jira-duplicate](https://github.com/vimkim/cubrid-jira-duplicate) <sub>updated 2026-12-29</sub> — Ranks possible duplicate and related CUBRID Jira issues before you file a new one
-- [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) <sub>updated 2026-12-29</sub> — Background PR orchestrator that chains code review, CI, failure analysis, and confirmed follow-up actions (private)
+- [cubrid-pr-flow](https://github.com/vimkim/cubrid-pr-flow) <sub>updated 2026-12-30</sub> — Background PR orchestrator that chains code review, CI, failure analysis, and confirmed follow-up actions (private)
 - [cubrid-xref](https://github.com/vimkim/cubrid-xref) <sub>updated 2026-12-29</sub> — Cached two-way lookup between CUBRID GitHub PRs (engine and testcase repos) and CBRD JIRA issues
 - [my-cubrid-prs](https://github.com/vimkim/my-cubrid-prs) <sub>updated 2026-12-29</sub> — Dashboard and CLI showing whose turn each open CUBRID PR is across CI, reviewers, and author (private)
 
@@ -152,7 +152,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 - [cubrid-build-coordinator](https://github.com/vimkim/cubrid-build-coordinator) <sub>updated 2026-12-29</sub> — Coordinates CUBRID builds and defers installation while an installation prefix is in use
 - [cubrid-workenv](https://github.com/vimkim/cubrid-workenv) <sub>updated 2026-12-29</sub> — Prepares dedicated CUBRID installations and separate runtime resources for each source worktree
-- [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) <sub>updated 2026-12-29</sub> — Ticket-first CLI for managing CUBRID Git worktrees, PR review checkouts, build preparation, and Herdr workspaces/tabs
+- [cubrid-worktree](https://github.com/vimkim/cubrid-worktree) <sub>updated 2026-12-30</sub> — Ticket-first CLI for managing CUBRID Git worktrees, PR review checkouts, build preparation, and Herdr workspaces/tabs
 - [my-cubrid-dev-containers](https://github.com/vimkim/my-cubrid-dev-containers) <sub>updated 2025-02-19</sub> — Dev Containers for CUBRID development
 - [my-cubrid-justfiles](https://github.com/vimkim/my-cubrid-justfiles) <sub>updated 2026-07-15</sub> — Personal per-ticket CUBRID justfiles (private)
 
@@ -175,7 +175,7 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### CUBRID OOS project suite
 
-- [cubrid-oos-context](https://github.com/vimkim/cubrid-oos-context) <sub>updated 2026-12-17</sub> — Authoritative CUBRID OOS project context docs consumed by AI agent skills
+- [cubrid-oos-context](https://github.com/vimkim/cubrid-oos-context) <sub>updated 2026-12-30</sub> — Authoritative CUBRID OOS project context docs consumed by AI agent skills
 - [cubrid-oos-search](https://github.com/vimkim/cubrid-oos-search) <sub>updated 2026-03-30</sub> — Semantic search over the CUBRID OOS knowledge vault (LlamaIndex + ChromaDB)
 - [cubrid-oos-test](https://github.com/vimkim/cubrid-oos-test) <sub>updated 2026-06-15</sub> — Simple test framework (just + shell automation) for CUBRID OOS project
 - [cubrid-oos-vault](https://github.com/vimkim/cubrid-oos-vault) <sub>updated 2026-04-01</sub> — CUBRID OOS knowledge vault published as a Quartz digital garden
@@ -183,20 +183,20 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 ### CUBRID docs, scripts & workflow rules
 
 - [cubrid-dev2-btree-radix-sort-lean-verification](https://github.com/vimkim/cubrid-dev2-btree-radix-sort-lean-verification) <sub>updated 2026-12-29</sub> — Executable Lean 4 model, correctness proofs, and counterexamples verifying a CUBRID B-tree radix sort design
-- [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-28</sub> — CUBRID-related utility scripts and settings
+- [my-cubrid](https://github.com/vimkim/my-cubrid) <sub>updated 2026-12-30</sub> — CUBRID-related utility scripts and settings
 - [my-cubrid-docs](https://github.com/vimkim/my-cubrid-docs) <sub>updated 2026-12-30</sub> — Personal knowledge base of CUBRID design notes and architecture docs
 - [my-cubrid-doxygen](https://github.com/vimkim/my-cubrid-doxygen) <sub>updated 2025-09-15</sub> — Personal Doxygen config for CUBRID source
 - [my-cubrid-jira](https://github.com/vimkim/my-cubrid-jira) <sub>updated 2026-12-30</sub> — CUBRID JIRA issues and drafts in Markdown
 - [my-cubrid-page-buffer-seminar](https://github.com/vimkim/my-cubrid-page-buffer-seminar) <sub>updated 2026-12-29</sub> — Bilingual CUBRID page-buffer seminar, English maintainer guide, and source-grounded evidence
 - [my-cubrid-wiki](https://github.com/vimkim/my-cubrid-wiki) <sub>updated 2026-12-29</sub> — Korean CUBRID architecture wiki, web viewer, periodic CodeWiki updater, study cards, and agent skill (private)
-- [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) <sub>updated 2026-12-29</sub> — Single source of truth for personal CUBRID work habits, `sync-lock.toml` drift checks, and tracked automations (private)
+- [my-cubrid-workflow](https://github.com/vimkim/my-cubrid-workflow) <sub>updated 2026-12-30</sub> — Single source of truth for personal CUBRID work habits, `sync-lock.toml` drift checks, and tracked automations (private)
 
 ### AI agent orchestration & workflow
 
 #### Herdr orchestration, memory & alerts
 
 - [failure-tracker](https://github.com/vimkim/failure-tracker) <sub>updated 2026-12-29</sub> — SQLite ledger and CLI for tracking recurring workflow, skill, hook, and tool failures so parallel agents can fix root causes structurally
-- [hc-commander](https://github.com/vimkim/hc-commander) <sub>updated 2026-12-29</sub> — Orchestration CLI (`hcc`), background supervision daemon, status web UI (`hcc-web`), and plugin host for `herdr-core` agent terminals
+- [hc-commander](https://github.com/vimkim/hc-commander) <sub>updated 2026-12-30</sub> — Orchestration CLI (`hcc`), background supervision daemon, status web UI (`hcc-web`), and plugin host for `herdr-core` agent terminals
 - [hc-commander-cubrid](https://github.com/vimkim/hc-commander-cubrid) <sub>updated 2026-12-30</sub> — CUBRID workflow plugin for `hc-commander` adding policy guards, CI patrol signals, provisioners, and close gates (private)
 - [herdr-next-to-current](https://github.com/vimkim/herdr-next-to-current) <sub>updated 2026-12-29</sub> — Python helper for creating adjacent Herdr Spaces and interactively reordering workspaces
 - [hermes-notify](https://github.com/vimkim/hermes-notify) <sub>updated 2026-12-29</sub> — Shared Discord outbox, kind-based channel router, and standalone `cubrid-ci-watch` event notifier
@@ -211,8 +211,8 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 - [learn-with-interview](https://github.com/vimkim/learn-with-interview) <sub>updated 2026-12-29</sub> — Claude Code plugin that turns technical papers and docs into scored Socratic study drills
 - [lsp-cli](https://github.com/vimkim/lsp-cli) <sub>updated 2025-12-31</sub> — CLI LSP client for simple querying and LLM automation (WIP)
 - [my-cubrid-formal-verification-skills](https://github.com/vimkim/my-cubrid-formal-verification-skills) <sub>updated 2026-12-29</sub> — Formal verification agent skills checking engine invariants directly against a CUBRID checkout (private)
-- [my-cubrid-skills](https://github.com/vimkim/my-cubrid-skills) <sub>updated 2026-12-29</sub> — AI agent skills for CUBRID development (JIRA lookup, PR review, CI failure analysis, test creation, and more)
-- [my-skills](https://github.com/vimkim/my-skills) <sub>updated 2026-12-29</sub> — General-purpose Codex and Claude Code skills for work tracking, PR reviews, documentation, and handoffs
+- [my-cubrid-skills](https://github.com/vimkim/my-cubrid-skills) <sub>updated 2026-12-30</sub> — AI agent skills for CUBRID development (JIRA lookup, PR review, CI failure analysis, test creation, and more)
+- [my-skills](https://github.com/vimkim/my-skills) <sub>updated 2026-12-30</sub> — General-purpose Codex and Claude Code skills for work tracking, PR reviews, documentation, and handoffs
 
 ### Terminal TUIs, CLIs & libraries
 
@@ -248,9 +248,9 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 - [blog](https://github.com/vimkim/blog) <sub>updated 2026-12-29</sub> — Bilingual Korean and English technical blog built with Astro 5 and deployed to GitHub Pages
 - [dotfiles](https://github.com/vimkim/dotfiles) <sub>updated 2026-12-30</sub> — Personal Linux dotfiles managed with chezmoi for Nushell, Zsh, terminal tools, and shared scripts
-- [dotfiles-windows](https://github.com/vimkim/dotfiles-windows) <sub>updated 2026-12-29</sub> — Windows-native dotfiles managed with chezmoi without requiring Bash or WSL
+- [dotfiles-windows](https://github.com/vimkim/dotfiles-windows) <sub>updated 2026-12-30</sub> — Windows-native dotfiles managed with chezmoi without requiring Bash or WSL
 - [vimkim.github.io](https://github.com/vimkim/vimkim.github.io) <sub>updated 2026-12-29</sub> — Static bilingual CV site (`vimkim.dev`) compiled from a single validated YAML source
-- [wallpaper-deliberate-practice](https://github.com/vimkim/wallpaper-deliberate-practice) <sub>updated 2026-12-29</sub> — Per-monitor pixel-exact HTML/CSS wallpaper renderer and Windows desktop/lock-screen applier
+- [wallpaper-deliberate-practice](https://github.com/vimkim/wallpaper-deliberate-practice) <sub>updated 2026-12-30</sub> — Per-monitor pixel-exact HTML/CSS wallpaper renderer and Windows desktop/lock-screen applier
 
 ### Deprecated projects
 
