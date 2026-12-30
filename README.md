@@ -10,13 +10,13 @@ Rust · C++ · Go · Linux
 
 ### Colemak + Korean input stack
 
-I maintain an OS-agnostic Colemak-for-programmers layout specification (`colemakp`) paired with native Korean Dubeolsik input and `Right Alt` switching across Windows and Linux.
+I maintain an OS-agnostic Colemak-for-programmers layout specification (`colemakp`) with global Windows/Linux implementations, plus dedicated Korean Dubeolsik IMEs with `Right Alt` switching.
 
 | Project | What it helps with |
 | --- | --- |
-| [colemakp](https://github.com/vimkim/colemakp) | OS-agnostic ANSI-104 layout SSOT (`spec/colemakp.json`, Shift-swapped number and bracket symbols, no AltGr). |
-| [colemak-krw](https://github.com/vimkim/colemak-krw) | Native Windows TSF IME in Rust (4 immutable DLL variants) pairing Colemak / Colemakp with Korean Dubeolsik. |
-| [colemak-krl](https://github.com/vimkim/colemak-krl) | Linux XKB layouts (`fcitx5` and `kime`) and Python/`uv` CLI with `libxkbcommon` verification. |
+| [colemakp](https://github.com/vimkim/colemakp) | OS-agnostic ANSI-104 layout SSOT (`spec/colemakp.json`) with global Windows (`KbdLayerDescriptor` DLLs) and Linux (pure XKB) implementations. |
+| [colemak-hangul-win](https://github.com/vimkim/colemak-hangul-win) | Native Windows TSF IME in Rust (4 immutable DLL variants) pairing Colemak / Colemakp with Korean Dubeolsik and `Right Alt` switching. |
+| [colemak-hangul-linux](https://github.com/vimkim/colemak-hangul-linux) | Linux XKB layouts (`fcitx5` and `kime`) and Python/`uv` CLI pairing Colemak / Colemakp with Korean Dubeolsik and `Right Alt` switching. |
 
 ### CUBRID & SQLite tooling
 
@@ -84,9 +84,9 @@ Dates show the latest commit on each project's default branch (UTC), refreshed w
 
 ### Colemak + Korean input (colemakp)
 
-- [colemakp](https://github.com/vimkim/colemakp) <sub>updated 2026-12-29</sub> — OS-agnostic ANSI-104 keyboard layout SSOT swapping the number row and bracket keys for unshifted programming symbols
-- [colemak-krw](https://github.com/vimkim/colemak-krw) <sub>updated 2026-12-29</sub> — Native Windows TSF IME in Rust offering Colemak and Colemakp layouts with Korean Dubeolsik across four immutable DLL variants
-- [colemak-krl](https://github.com/vimkim/colemak-krl) <sub>updated 2026-12-29</sub> — Linux XKB layouts (`fcitx5` and `kime`) and Python/`uv` CLI pairing Colemak and Colemakp with Korean Dubeolsik and Right Alt switching
+- [colemakp](https://github.com/vimkim/colemakp) <sub>updated 2026-12-30</sub> — OS-agnostic ANSI-104 keyboard layout SSOT with global Windows and Linux implementations (no AltGr or IME toggle)
+- [colemak-hangul-win](https://github.com/vimkim/colemak-hangul-win) <sub>updated 2026-12-30</sub> — Native Windows TSF IME in Rust offering Colemak and Colemakp layouts with Korean Dubeolsik and Right Alt switching
+- [colemak-hangul-linux](https://github.com/vimkim/colemak-hangul-linux) <sub>updated 2026-12-30</sub> — Linux XKB layouts (`fcitx5` and `kime`) and Python/`uv` CLI pairing Colemak and Colemakp with Korean Dubeolsik and Right Alt switching
 
 ### Storage inspectors (Volmap)
 
